@@ -8,11 +8,11 @@
 
 <link rel="icon" href="data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20viewBox%3D%270%200%20108%20108%27%3E%3CclipPath%20id%3D%27r%27%3E%3Crect%20width%3D%27108%27%20height%3D%27108%27%20rx%3D%2724%27%2F%3E%3C%2FclipPath%3E%3Cg%20clip-path%3D%27url%28%23r%29%27%3E%3Crect%20width%3D%27108%27%20height%3D%27108%27%20fill%3D%27%231C1917%27%2F%3E%3Cpath%20d%3D%27M0%2010%209%2018%2018%2010%2027%2018%2036%2010%2045%2018%2054%2010%2063%2018%2072%2010%2081%2018%2090%2010%2099%2018%20108%2010%20108%206%200%206Z%27%20fill%3D%27%239E2A2B%27%2F%3E%3Cpath%20d%3D%27M0%2098%209%2090%2018%2098%2027%2090%2036%2098%2045%2090%2054%2098%2063%2090%2072%2098%2081%2090%2090%2098%2099%2090%20108%2098%20108%20102%200%20102Z%27%20fill%3D%27%232D4739%27%2F%3E%3Cpath%20d%3D%27M54%2016%2092%2054%2054%2092%2016%2054Z%27%20fill%3D%27%23C68B2C%27%2F%3E%3Cpath%20d%3D%27M54%2023%2085%2054%2054%2085%2023%2054Z%27%20fill%3D%27%231C1917%27%2F%3E%3Cpath%20d%3D%27M54%2030%2078%2054%2054%2078%2030%2054Z%27%20fill%3D%27%239E2A2B%27%2F%3E%3Cpath%20d%3D%27M54%2043%2065%2054%2054%2065%2043%2054Z%27%20fill%3D%27%23F2ECE1%27%2F%3E%3Cpath%20d%3D%27M54%2050%2058%2054%2054%2058%2050%2054Z%27%20fill%3D%27%232D4739%27%2F%3E%3C%2Fg%3E%3C%2Fsvg%3E">
 <title>نظّف — نظّف جوالك وانت مطمئن</title>
-<meta name="description" content="نظّف: تطبيق أندرويد بهوية سدو يفحص جوالك ويرتب لك وش ماكل المساحة، ويراقب تطبيقات الخلفية واستهلاكها مباشرة. بدون إعلانات وبدون تتبع. الاتصال الوحيد اختياري لفحص التحديثات ومقفل افتراضيًا.">
+<meta name="description" content="نظّف: تطبيق أندرويد بهوية سدو يفحص جوالك ويرتب لك وش ماخذ المساحة، ويراقب تطبيقات الخلفية واستهلاكها مباشرة. بدون إعلانات وبدون تتبع. الاتصال الوحيد اختياري لفحص التحديثات ومقفل افتراضيًا.">
 <meta name="theme-color" content="#1C1917">
 <meta property="og:type" content="website">
 <meta property="og:title" content="نظّف — نظّف جوالك وانت مطمئن">
-<meta property="og:description" content="يفحص جوالك ويرتب لك وش ماكل المساحة. الآمن يتحدد لك، والباقي تراجعه بنفسك قبل أي حذف.">
+<meta property="og:description" content="يفحص جوالك ويرتب لك وش ماخذ المساحة. الآمن يتحدد لك، والباقي تراجعه بنفسك قبل أي حذف.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
 <link href="https://fonts.googleapis.com/css2?family=IBM+Plex+Sans+Arabic:wght@400;500;600;700&family=Noto+Kufi+Arabic:wght@400;600;700&family=IBM+Plex+Mono:wght@500;600&display=swap" rel="stylesheet">
@@ -92,8 +92,8 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
 .phone.back{order:2;margin-top:46px;animation:floaty2 8s ease-in-out infinite}
 @media(max-width:900px){.phones{margin-top:16px}.phones .phone{zoom:1}.phone.back{display:none}.phone.main{animation:none}}
 @media(max-width:520px){.phone{width:min(300px,88vw)}.phone .scr{height:640px}}
-@keyframes floaty{0%,100%{transform:translateY(0) rotate(1.2deg)}50%{transform:translateY(-12px) rotate(1.2deg)}}
-@keyframes floaty2{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-9px) rotate(-1.2deg)}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-12px) rotate(0deg)}}
+@keyframes floaty2{0%,100%{transform:translateY(0) rotate(0deg)}50%{transform:translateY(-9px) rotate(0deg)}}
 .phone::before,.phone::after{content:"";position:absolute;right:-3px;width:3px;border-radius:3px;background:#3a2a18}
 .phone::before{top:118px;height:56px}
 .phone::after{top:186px;height:92px}
@@ -410,7 +410,7 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;line-height:1.5;margin:1
 .theme-stage{display:flex;justify-content:center;position:relative;padding:20px 0}
 .theme-stage::before{content:"";position:absolute;width:min(420px,92vw);height:min(420px,92vw);border-radius:50%;
   background:radial-gradient(closest-side,rgba(225,154,47,.16),transparent);top:50%;inset-inline-start:50%;transform:translate(50%,-50%)}
-.theme-stage .phone{position:relative;inset:auto;animation:none;transform:rotate(-2deg)}
+.theme-stage .phone{position:relative;inset:auto;animation:none;transform:rotate(0deg)}
 .glass-note{margin-top:16px;color:var(--faint);font-size:.9rem;font-weight:700;text-align:center}
 
 .steps{display:grid;grid-template-columns:repeat(3,1fr);gap:16px}
@@ -552,7 +552,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
 .ring .pct{inset:0;padding:0 14px;text-align:center;gap:4px;justify-content:center}
 .ring .pct b{font-size:2.28rem;line-height:1.08;font-weight:800;letter-spacing:0}
 .ring .pct .cap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:100%;white-space:normal}
-.ring .pct .cap .cap-a,.ring .pct .cap .cap-b{display:block;width:100%;text-align:center;white-space:nowrap;font-size:.76rem;line-height:1.55;font-weight:600}
+.ring .pct .cap .cap-a,.ring .pct .cap .cap-b{display:block;width:100%;text-align:center;white-space:nowrap;font-size:.8rem;line-height:1.6;font-weight:600;letter-spacing:0;font-family:inherit}
 .segbar{height:9px;margin-top:14px}
 .legend{gap:13px 20px;margin-top:14px}
 .legend>div{min-width:0}
@@ -576,7 +576,6 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       <a href="#themes">الثيمات</a>
       <a href="#privacy">الخصوصية</a>
       <a href="#roadmap">القادم</a>
-      <a href="#beta">البيتا</a>
       <a href="#faq">أسئلة</a>
       <a class="nav-cta" href="#download">قريبًا</a>
     </div>
@@ -590,7 +589,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       <div>
         <span class="soon"><i></i> قريبًا على أندرويد</span>
         <h1>نظّف جوالك<br>وانت <span class="hl">مطمئن<svg viewBox="0 0 200 10" preserveAspectRatio="none"><path d="M2 8 Q 100 -2 198 7" fill="none" stroke="#9E2A2B" stroke-width="4" stroke-linecap="round"/></svg></span></h1>
-        <p class="lead">يفحص جوالك ويوريك وش ماكل المساحة. الآمن يتحدد لك جاهز، والباقي تراجعه بنفسك قبل أي حذف.</p>
+        <p class="lead">يفحص جوالك ويوريك وش ماخذ المساحة. الآمن يتحدد لك جاهز، والباقي تراجعه بنفسك قبل أي حذف.</p>
         <div class="hero-btns">
           <a class="btn btn-gold" href="#download">
             <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3v12m0 0 4.5-4.5M12 15 7.5 10.5M4 20h16"/></svg>
@@ -891,7 +890,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
         <div class="theme-tabs" role="tablist" aria-label="الثيمات">
           <button class="ttab on" type="button" data-theme="sadu" role="tab" aria-selected="true">
             <span class="sw sw-sadu"></span>
-            <span><b>سدو</b><span>بني وذهبي، بنقشة ومثلثات سدو</span></span>
+            <span><b>سدو</b><span>بني وذهبي، بنقشة سدو</span></span>
             <svg class="chk" width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M4 12.5 9.5 18 20 6.5"/></svg>
           </button>
           <button class="ttab" type="button" data-theme="material" role="tab" aria-selected="false">
@@ -950,7 +949,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
               <div class="floatbar" id="themeBar"><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>الإعدادات</span></div>
             </div>
           </div>
-          <p class="glass-note" id="themeNote">نقشة سدو وشريط مثلثات متصل، وبار عائم بحدّ ذهبي</p>
+          <p class="glass-note" id="themeNote">نقشة سدو، وبار عائم بحدّ ذهبي</p>
         </div>
       </div>
     </div>
@@ -1026,30 +1025,6 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
         <small>مرة واحدة · للأبد · مفتاح تفعيل يشتغل بدون إنترنت</small>
       </div>
       <div class="pro-feats">
-        <div class="pro-feat">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
-          <div><b>فحص مجدول متقدم</b><span>مواعيد وقواعد مختلفة لكل قسم. هذه من مزايا برو القادمة، والحالي مجدول عام واحد للكل.</span></div>
-        </div>
-        <div class="pro-feat">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-6.5 18M12 3l6.5 18M9.8 21 11 11.5M14.2 21 13 11.5"/></svg></span>
-          <div><b>تنظيف تلقائي للآمن</b><span>الآمن بس يروح للمهملات بالخلفية، والباقي ما ينلمس.</span></div>
-        </div>
-        <div class="pro-feat">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span>
-          <div><b>تقارير مفصلة بالعربي</b><span>تقرير واضح بعد كل تنظيف: وش راح، وكم وفّرت بالضبط.</span></div>
-        </div>
-        <div class="pro-feat">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="7.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="10" r="1.3" fill="currentColor" stroke="none"/><path d="M12 21c4 0 9-2.7 9-9"/></svg></span>
-          <div><b>تخصيصات زيادة للثيمات</b><span>تعديلات أعمق على الألوان والشكل، فوق الثيمات الأساسية.</span></div>
-        </div>
-        <div class="pro-feat">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="2.5"/><rect x="3" y="13" width="8" height="8" rx="2.5"/><rect x="13" y="13" width="8" height="8" rx="2.5"/></svg></span>
-          <div><b>أداة للشاشة الرئيسية</b><span>حالة مساحتك وزر فحص سريع، من شاشتك الرئيسية على طول.</span></div>
-        </div>
-        <div class="pro-feat">
-          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.4l6.1-.8Z"/></svg></span>
-          <div><b>دعم أولوية</b><span>تواصل مباشر مع المطوّر نفسه، ورد أسرع على ملاحظاتك.</span></div>
-        </div>
       </div>
       <p class="pro-note">كل شي قابل للتغيير الحين، وما يثبت إلا مع النسخة العامة.</p>
     </div>
@@ -1073,7 +1048,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
             <h3>نظّف على الكمبيوتر</h3>
             <span class="road-tag">قادم</span>
           </div>
-          <p>نسخة للكمبيوتر بنفس الفكرة: تفحص جهازك وتوريك وش ماكل المساحة، وتحدد لك الآمن بس. والباقي تراجعه بنفسك، وتشوف التقرير قبل أي حذف، والمحذوف يروح للمهملات وتقدر تسترجعه.</p>
+          <p>نسخة للكمبيوتر بنفس الفكرة: تفحص جهازك وتوريك وش ماخذ المساحة، وتحدد لك الآمن بس. والباقي تراجعه بنفسك، وتشوف التقرير قبل أي حذف، والمحذوف يروح للمهملات وتقدر تسترجعه. وراح يكون فيها مزايا أكثر.</p>
         </article>
         <article class="road-item reveal">
           <span class="road-dot open" aria-hidden="true"><i></i></span>
@@ -1086,7 +1061,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
           <p>كذا تصير الهوية السعودية جاهزة للاستخدام بدل ما كل واحد يبدأ من الصفر، وكل مشروع يضيف عليها يكبّرها.</p>
           <div class="road-parts">
             <span>الألوان</span>
-            <span>النقشات والمثلثات</span>
+            <span>النقشات</span>
             <span>الأزرار والبطاقات</span>
             <span>قوالب جاهزة</span>
           </div>
@@ -1100,67 +1075,6 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
   </div>
 </section>
 
-<section class="beta" id="beta">
-  <div class="wrap">
-    <div class="beta-card reveal">
-      <div class="diamonds"></div>
-      <div class="beta-grid">
-        <div>
-          <span class="beta-status"><i></i> التسجيل ما فتح بعد</span>
-          <h2>جرّب نظّف<br>قبل الإطلاق</h2>
-          <p class="beta-lead">نجهّز قسم البيتا من الحين، بس لسى ما خلصنا من مراحل التجربة الخاصة. متى خلصنا، نفتح التسجيل هنا وتبدأ دعوات التجربة.</p>
-          <div class="beta-steps">
-            <div class="beta-step">
-              <span class="n">01</span>
-              <div><b>تسجّل إذا فتح الباب</b><span>اسمك وبريدك ونوع جهازك، وبس.</span></div>
-            </div>
-            <div class="beta-step">
-              <span class="n">02</span>
-              <div><b>توصلك دعوة التجربة</b><span>نرسل لك رابط النسخة التجريبية على بريدك.</span></div>
-            </div>
-            <div class="beta-step">
-              <span class="n">03</span>
-              <div><b>تجرّب وترسل ملاحظاتك</b><span>وش ضبط معك، ووش يحتاج شغل قبل الإطلاق.</span></div>
-            </div>
-          </div>
-        </div>
-        <div class="beta-form" aria-label="نموذج التسجيل في البيتا">
-          <h3>التسجيل في البيتا</h3>
-          <p class="form-note">النموذج جاهز، وينفتح بعد ما نخلص مراحل التجربة.</p>
-          <form>
-            <fieldset disabled>
-              <div class="beta-field">
-                <label for="beta-name">الاسم</label>
-                <input id="beta-name" name="name" type="text" placeholder="اسمك" autocomplete="name">
-              </div>
-              <div class="beta-field">
-                <label for="beta-email">البريد الإلكتروني</label>
-                <input id="beta-email" name="email" type="email" placeholder="name@example.com" dir="ltr" style="text-align:end" autocomplete="email">
-              </div>
-              <div class="beta-field">
-                <label for="beta-device">نوع الجهاز</label>
-                <select id="beta-device" name="device">
-                  <option>اختر جهازك</option>
-                  <option>سامسونج</option>
-                  <option>شاومي</option>
-                  <option>هواوي</option>
-                  <option>ون بلس</option>
-                  <option>جوجل بكسل</option>
-                  <option>غيره</option>
-                </select>
-              </div>
-              <button class="btn beta-submit" type="submit">
-                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
-                التسجيل يفتح قريبًا
-              </button>
-            </fieldset>
-          </form>
-          <p class="soon-note">الحين: تجربة خاصة · بعدها: البيتا</p>
-        </div>
-      </div>
-    </div>
-  </div>
-</section>
 
 <section id="faq" style="padding-top:20px">
   <div class="wrap">
@@ -1216,7 +1130,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       نظّف
     </a>
     <span>نظّف جوالك وانت مطمئن</span>
-    <span class="sp">من السعودية · أندرويد · قريبًا على GitHub</span>
+    <span class="sp">أندرويد · قريبًا على GitHub</span>
   </div>
 </footer>
 
@@ -1269,7 +1183,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
   });
 
   var items = ["تنظيف واتس آب وتيليجرام","ملفات وصور مكررة ومتشابهة","تقرير قبل الحذف","مهملات تقدر تسترجع منها",
-    "مراقبة خلفية حية","اكتشاف روت ذكي","تنظيف عميق بالروت","ثلاثة ثيمات","بدون إعلانات","فحص تحديثات اختياري"];
+    "مراقبة خلفية حية","تنظيف عميق بالروت","ثلاثة ثيمات","بدون إعلانات","فحص تحديثات اختياري"];
   var colors = ["#9E2A2B","#C68B2C","#2D4739","#F2ECE1"];
   var track = document.getElementById("stripTrack");
   var html = "";
@@ -1320,7 +1234,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
 
   var themes = {
     sadu: { name: "سدو", arc: "url(#themeGrad)",
-      note: "نقشة سدو وشريط مثلثات متصل، وبار عائم بحدّ ذهبي" },
+      note: "نقشة سدو، وبار عائم بحدّ ذهبي" },
     material: { name: "ألوان جوالك", arc: "#cfa8e8",
       note: "ألوان خلفيتك، وأزرار ومؤشرات بأشكال Material You" },
     glass: { name: "الزجاج السائل", arc: "#ffffff",
