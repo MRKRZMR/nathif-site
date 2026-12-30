@@ -548,6 +548,15 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
 #themeScr[data-theme="material"] .scard{border-radius:28px}
 #themeScr[data-theme="glass"]{--s-card:rgba(255,255,255,.15);--s-acc:#6fe3cf;--s-acc2:#c9fff3;background:radial-gradient(280px 220px at 85% 8%,rgba(111,227,207,.55),transparent 68%),radial-gradient(300px 280px at 8% 68%,rgba(200,90,23,.5),transparent 70%),linear-gradient(165deg,#0d1b1e,#12333a 55%,#0d1b1e)}
 #themeScr[data-theme="glass"] .scan-btn{color:#052620;background:linear-gradient(180deg,#c9fff3,#6fe3cf)}
+/* ring text balanced like app: equal lines, centered inside circle */
+.ring{width:170px;height:170px}
+.ring svg{width:170px;height:170px;display:block}
+.ring .pct{inset:0;padding:0 16px;text-align:center;gap:3px}
+.ring .pct b{font-size:1.8rem;line-height:1.15}
+.ring .pct .cap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:100%;white-space:normal}
+.ring .pct .cap .cap-a,.ring .pct .cap .cap-b{display:block;width:100%;text-align:center;white-space:nowrap;font-size:.7rem;line-height:1.6;font-weight:600}
+.ring .pct .cap .cap-a{color:var(--s-ink)}
+.ring .pct .cap .cap-b{color:var(--s-muted)}
 </style>
 </head>
 <body>
@@ -657,7 +666,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                     <circle id="ringArc" cx="48" cy="48" r="40" fill="none" stroke="url(#ringGrad)" stroke-width="13"
                       stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"/>
                   </svg>
-                  <div class="pct"><b><span id="ringPct">0</span>%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><br>من أصل 225 جيجابايت</span></div>
+                  <div class="pct"><b><span id="ringPct">0</span>%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><span class="cap-b">من أصل 225 جيجابايت</span></span></div>
                 </div>
                 <div class="segbar" aria-hidden="true"><i class="s1" style="width:40%"></i><i class="s2" style="width:30%"></i><i class="s3" style="width:20%"></i><i class="s4" style="width:10%"></i></div>
                 <div class="legend">
@@ -916,7 +925,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                     <circle id="themeArc" cx="48" cy="48" r="40" fill="none" stroke="url(#themeGrad)" stroke-width="13"
                       stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="158"/>
                   </svg>
-                  <div class="pct"><b>37%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><br>من أصل 225 جيجابايت</span></div>
+                  <div class="pct"><b>37%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><span class="cap-b">من أصل 225 جيجابايت</span></span></div>
                 </div>
                 <div class="segbar" aria-hidden="true"><i class="s1" style="width:40%"></i><i class="s2" style="width:30%"></i><i class="s3" style="width:20%"></i><i class="s4" style="width:10%"></i></div>
                 <div class="legend">
