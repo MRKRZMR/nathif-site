@@ -52,7 +52,7 @@ nav{position:fixed;inset:0 0 auto 0;z-index:50;backdrop-filter:blur(14px);-webki
   background:radial-gradient(900px 520px at 85% -10%,rgba(201,106,30,.28),transparent 60%),
              radial-gradient(700px 500px at 8% 30%,rgba(200,64,42,.14),transparent 60%),
              linear-gradient(180deg,#1c1208,var(--bg))}
-.hero-grid{display:grid;grid-template-columns:1.05fr .95fr;gap:40px;align-items:center}
+.hero-grid{display:grid;grid-template-columns:1fr 1.08fr;gap:36px;align-items:center}
 @media(max-width:900px){.hero-grid{grid-template-columns:1fr;text-align:center}}
 .soon{display:inline-flex;align-items:center;gap:8px;border:1px solid var(--line);border-radius:99px;
   padding:6px 16px;color:var(--gold2);font-weight:700;font-size:.9rem;background:rgba(225,154,47,.08)}
@@ -76,16 +76,18 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
 .hero-points span{display:flex;align-items:center;gap:7px}
 .hero-points svg{color:var(--green);flex:none}
 
-.phones{position:relative;height:700px}
-@media(max-width:900px){.phones{height:688px;margin-top:10px}}
-.phone{position:absolute;width:300px;border-radius:38px;padding:10px;background:#0a0603;
+.phones{position:relative;display:flex;gap:14px;justify-content:center;align-items:flex-start}
+.phones .phone{zoom:.9}
+@media(max-width:1100px) and (min-width:901px){.phones .phone{zoom:.74}}
+.phone{position:relative;width:300px;flex:none;border-radius:38px;padding:10px;background:#0a0603;
   border:1px solid rgba(245,236,221,.16);box-shadow:0 50px 90px -30px rgba(0,0,0,.85),inset 0 0 0 2px #241708}
 .phone .scr{border-radius:29px;overflow:hidden;position:relative;height:648px;display:flex;flex-direction:column}
-.phone.main{inset-inline-start:6%;top:0;z-index:2;animation:floaty 7s ease-in-out infinite}
-.phone.back{inset-inline-end:0;top:64px;transform:rotate(-6deg) scale(.92);opacity:.96;animation:floaty2 8s ease-in-out infinite}
-@media(max-width:520px){.phone{width:min(300px,86vw)}.phone .scr{height:640px}.phone.main{inset-inline-start:0}.phone.back{inset-inline-end:0}}
-@keyframes floaty{0%,100%{transform:translateY(0) rotate(2deg)}50%{transform:translateY(-14px) rotate(2deg)}}
-@keyframes floaty2{0%,100%{transform:translateY(0) rotate(-6deg) scale(.92)}50%{transform:translateY(-10px) rotate(-6deg) scale(.92)}}
+.phone.main{order:1;z-index:2;animation:floaty 7s ease-in-out infinite}
+.phone.back{order:2;margin-top:46px;animation:floaty2 8s ease-in-out infinite}
+@media(max-width:900px){.phones{margin-top:16px}.phones .phone{zoom:1}.phone.back{display:none}.phone.main{animation:none}}
+@media(max-width:520px){.phone{width:min(300px,88vw)}.phone .scr{height:640px}}
+@keyframes floaty{0%,100%{transform:translateY(0) rotate(1.2deg)}50%{transform:translateY(-12px) rotate(1.2deg)}}
+@keyframes floaty2{0%,100%{transform:translateY(0) rotate(-1.2deg)}50%{transform:translateY(-9px) rotate(-1.2deg)}}
 .phone::before,.phone::after{content:"";position:absolute;right:-3px;width:3px;border-radius:3px;background:#3a2a18}
 .phone::before{top:118px;height:56px}
 .phone::after{top:186px;height:92px}
@@ -100,9 +102,9 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
 .scr{font-variant-numeric:tabular-nums;--s-bg:#1d1208;--s-card:#2c1c0c;--s-ink:#f5ecdd;--s-muted:#c9b48d;--s-acc:#e19a2f;--s-acc2:#f2b64f;--s-line:rgba(225,154,47,.25);
   background:var(--s-bg);color:var(--s-ink);transition:background .5s,color .5s}
 .scr .diamonds{opacity:.35}
-.scr-band{height:10px;flex:none;margin-top:7px;position:relative;z-index:1;
-  background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2748%27%20height%3D%2710%27%20viewBox%3D%270%200%2048%2010%27%3E%3Cpath%20d%3D%27M0%2010%206%200%2012%2010Z%27%20fill%3D%27%23c63d2a%27%2F%3E%3Cpath%20d%3D%27M12%200%2018%2010%2024%200Z%27%20fill%3D%27%23e8a33d%27%2F%3E%3Cpath%20d%3D%27M24%2010%2030%200%2036%2010Z%27%20fill%3D%27%232e7d5b%27%2F%3E%3Cpath%20d%3D%27M36%200%2042%2010%2048%200Z%27%20fill%3D%27%23efe3c8%27%2F%3E%3C%2Fsvg%3E");
-  background-size:48px 10px;background-repeat:repeat-x;background-position:center}
+.scr-band{height:12px;flex:none;margin-top:7px;position:relative;z-index:1;
+  background-image:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2756%27%20height%3D%2712%27%20viewBox%3D%270%200%2056%2012%27%3E%3Cpath%20d%3D%27M0%2012%207%200%2014%2012Z%27%20fill%3D%27%23c63d2a%27%2F%3E%3Cpath%20d%3D%27M14%200%2021%2012%2028%200Z%27%20fill%3D%27%23e8a33d%27%2F%3E%3Cpath%20d%3D%27M28%2012%2035%200%2042%2012Z%27%20fill%3D%27%232e7d5b%27%2F%3E%3Cpath%20d%3D%27M42%200%2049%2012%2056%200Z%27%20fill%3D%27%23efe3c8%27%2F%3E%3C%2Fsvg%3E");
+  background-size:56px 12px;background-repeat:repeat-x;background-position:center}
 .scr-top{padding:10px 18px 0;position:relative;z-index:1}
 .scr-top .hi{color:var(--s-muted);font-size:.78rem;font-weight:600;line-height:1.6}
 .scr-top .ttl{font-size:1.06rem;white-space:nowrap;font-weight:700;line-height:1.6}
@@ -110,24 +112,25 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
 .scard{background:var(--s-card);border:1px solid var(--s-line);border-radius:24px;padding:16px;
   transition:background .5s,border-color .5s,border-radius .5s,box-shadow .5s}
 .ringbox{display:flex;flex-direction:column;align-items:center;padding:12px 14px 10px}
-.ring{position:relative;width:118px;height:118px;flex:none}
+.ring{position:relative;width:156px;height:156px;flex:none}
 .ring svg{transform:rotate(-90deg)}
 .ring .pct{position:absolute;inset:0;display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px}
-.ring .pct b{font-size:1.62rem;font-weight:700;line-height:1.15}
-.ring .pct .cap{font-size:.65rem;color:var(--s-muted);font-weight:600;text-align:center;padding:0 10px;line-height:1.7;white-space:nowrap}
+.ring .pct b{font-size:1.95rem;font-weight:700;line-height:1.15}
+.ring .pct .cap .cap-a{color:var(--s-ink)}
+.ring .pct .cap{font-size:.67rem;color:var(--s-muted);font-weight:600;text-align:center;line-height:1.65;white-space:nowrap}
 .segbar{display:flex;gap:3px;width:100%;height:8px;border-radius:99px;overflow:hidden;margin-top:9px;background:rgba(140,140,140,.16)}
 .segbar i{display:block;height:100%}
 .segbar .s1{background:#e19a2f}.segbar .s2{background:#c8402a}.segbar .s3{background:#3fae7a}.segbar .s4{background:#c9b48d}
 .legend{display:grid;grid-template-columns:1fr 1fr;gap:8px 14px;width:100%;margin-top:10px}
-.legend .lg-top{display:flex;align-items:center;gap:6px;font-size:.72rem;font-weight:600;color:var(--s-muted);line-height:1.6;white-space:nowrap}
+.legend .lg-top{display:flex;align-items:center;gap:6px;font-size:.76rem;font-weight:600;color:var(--s-muted);line-height:1.6;white-space:nowrap}
 .legend i{width:9px;height:9px;border-radius:50%;flex:none}
 .legend .d1{background:#e19a2f}.legend .d2{background:#c8402a}.legend .d3{background:#3fae7a}.legend .d4{background:#c9b48d}
-.legend .lg-size{display:block;font-weight:700;font-size:.8rem;color:var(--s-ink);margin-inline-start:15px;line-height:1.6;white-space:nowrap}
+.legend .lg-size{display:block;font-weight:700;font-size:.84rem;color:var(--s-ink);margin-inline-start:15px;line-height:1.6;white-space:nowrap}
 .clean-card{display:flex;align-items:center;gap:11px;padding:13px 14px}
 .clean-card .ic{width:42px;height:42px;border-radius:15px;flex:none;display:grid;place-items:center;
   background:rgba(225,154,47,.16);color:var(--s-acc);transition:border-radius .5s,background .5s}
 .clean-card b{display:block;font-size:.9rem;line-height:1.6}
-.clean-card span{font-size:.74rem;color:var(--s-muted);font-weight:500;line-height:1.7;display:block}
+.clean-card span{font-size:.72rem;color:var(--s-muted);font-weight:500;line-height:1.7;display:block}
 .clean-card .chev{margin-inline-start:auto;color:var(--s-muted);flex:none}
 .deep-tag{margin-inline-start:auto;flex:none;font-size:.7rem;font-weight:700;padding:3px 11px;border-radius:99px;
   background:rgba(63,174,122,.16);color:#5cc793}
@@ -145,18 +148,16 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
   background:linear-gradient(115deg,rgba(255,255,255,.13),transparent 46%)}
 .floatbar::after{content:"";position:absolute;bottom:-13px;left:50%;transform:translateX(-50%);
   width:104px;height:4px;border-radius:99px;background:var(--s-ink);opacity:.45}
-.floatbar .fb-dots{position:absolute;top:3px;inset-inline:30px;display:flex;justify-content:space-between;z-index:1}
-.floatbar .fb-dots i{width:5px;height:5px;transform:rotate(45deg)}
 .fb-item{display:flex;flex-direction:column;align-items:center;gap:3px;font-size:.6rem;font-weight:600;flex:1;min-width:0;
   color:var(--s-muted);padding:7px 1px 6px;line-height:1.4;border-radius:99px;white-space:nowrap;position:relative;transition:background .4s,color .4s,padding .4s}
 .fb-item.on{color:var(--s-acc);background:rgba(225,154,47,.13);outline:1px solid rgba(225,154,47,.65)}
-.fb-item.on::after{content:"";width:5px;height:5px;background:var(--s-acc);transform:rotate(45deg);margin-top:1px}
 .res-row{display:flex;align-items:center;gap:10px;padding:10px 2px;border-bottom:1px solid var(--s-line)}
 .res-row:last-child{border-bottom:none}
 .res-row .ic{width:40px;height:40px;border-radius:13px;flex:none;display:grid;place-items:center}
 .res-row b{display:block;font-size:.85rem;line-height:1.6;white-space:nowrap}
-.res-row .sub{font-size:.68rem;white-space:nowrap;color:var(--s-muted);font-weight:500;display:block;line-height:1.65}
-.res-row .sz{margin-inline-start:auto;font-weight:700;font-size:.92rem;white-space:nowrap;text-align:end;line-height:1.35}.res-row .sz small{display:block;font-size:.62rem;color:var(--s-muted);font-weight:700}
+.res-row>div{min-width:0;flex:1}
+.res-row .sub{font-size:.68rem;color:var(--s-muted);font-weight:500;display:block;line-height:1.65}
+.res-row .sz{margin-inline-start:auto;flex:none;font-weight:700;font-size:.92rem;white-space:nowrap;text-align:end;line-height:1.35}.res-row .sz small{display:block;font-size:.62rem;color:var(--s-muted);font-weight:700}
 .res-row .chev{color:var(--s-muted);flex:none}
 .tag{font-size:.66rem;font-weight:700;padding:2px 9px;border-radius:99px;white-space:nowrap}
 .tag.safe{background:rgba(63,174,122,.16);color:#5cc793}
@@ -180,8 +181,7 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
   --s-acc:#cfa8e8;--s-acc2:#cfa8e8;--s-line:rgba(207,168,232,.28);
   background:radial-gradient(260px 200px at 88% -6%,rgba(207,168,232,.24),transparent 70%),
              radial-gradient(200px 200px at -10% 78%,rgba(106,168,201,.16),transparent 70%),#1e1826}
-#themeScr[data-theme="material"] .diamonds,#themeScr[data-theme="material"] .scr-band,
-#themeScr[data-theme="material"] .fb-dots{display:none}
+#themeScr[data-theme="material"] .diamonds,#themeScr[data-theme="material"] .scr-band{display:none}
 #themeScr[data-theme="material"] .scard{border:none;border-radius:28px;box-shadow:none}
 #themeScr[data-theme="material"] .ringbox{border-radius:36px}
 #themeScr[data-theme="material"] .clean-card .ic{background:#4a3566;color:#e8d5f7;
@@ -206,7 +206,6 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
 #themeScr[data-theme="material"] .floatbar::before{display:none}
 #themeScr[data-theme="material"] .fb-item{padding:8px 2px}
 #themeScr[data-theme="material"] .fb-item.on{background:#4a3566;color:#f0e6f7;outline:none}
-#themeScr[data-theme="material"] .fb-item.on::after{display:none}
 
 /* ---- Liquid Glass: translucent refractive glass over a vibrant backdrop ---- */
 #themeScr[data-theme="glass"]{--s-card:rgba(255,255,255,.13);--s-ink:#ffffff;--s-muted:rgba(255,255,255,.8);
@@ -214,8 +213,7 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
   background:radial-gradient(300px 240px at 85% 6%,rgba(242,182,79,.85),transparent 68%),
              radial-gradient(320px 300px at 6% 62%,rgba(46,143,110,.9),transparent 70%),
              linear-gradient(165deg,#0d3a4a,#14666b 42%,#8a4a1c 96%)}
-#themeScr[data-theme="glass"] .diamonds,#themeScr[data-theme="glass"] .scr-band,
-#themeScr[data-theme="glass"] .fb-dots{display:none}
+#themeScr[data-theme="glass"] .diamonds,#themeScr[data-theme="glass"] .scr-band{display:none}
 #themeScr[data-theme="glass"] .scard{border-radius:30px;border:1px solid rgba(255,255,255,.38);
   backdrop-filter:blur(18px) saturate(1.9);-webkit-backdrop-filter:blur(18px) saturate(1.9);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.6),inset 0 -1px 0 rgba(255,255,255,.16),0 18px 36px -14px rgba(0,0,0,.45)}
@@ -241,7 +239,6 @@ h1 .hl svg{position:absolute;inset:auto 0 -6px 0;width:100%;height:10px}
 #themeScr[data-theme="glass"] .fb-item{color:rgba(255,255,255,.78);padding:8px 2px}
 #themeScr[data-theme="glass"] .fb-item.on{background:rgba(255,255,255,.3);color:#fff;
   outline:1px solid rgba(255,255,255,.55);box-shadow:inset 0 1px 0 rgba(255,255,255,.85)}
-#themeScr[data-theme="glass"] .fb-item.on::after{display:none}
 
 section{position:relative;padding:96px 0}
 .sec-head{max-width:680px;margin-bottom:48px}
@@ -331,22 +328,36 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;line-height:1.5;margin:1
 .ram-legend{display:flex;gap:18px;flex-wrap:wrap;color:var(--muted);font-size:.88rem;font-weight:700;line-height:1.7}
 .ram-legend span{display:flex;align-items:center;gap:7px}
 .ram-legend i{width:9px;height:9px;border-radius:50%;flex:none}
-.mon-tabs{display:flex;gap:8px;position:relative;margin-bottom:8px;flex-wrap:wrap}
-.mon-tabs span{border:1px solid var(--line2);border-radius:99px;padding:6px 16px;font-weight:700;
-  color:var(--muted);font-size:.9rem;line-height:1.7}
-.mon-tabs span.on{background:rgba(225,154,47,.14);border-color:var(--line);color:var(--gold2)}
-.mon-row{display:flex;align-items:center;gap:13px;padding:14px 2px;border-bottom:1px solid var(--line2);position:relative}
+.mon-group{display:flex;align-items:center;gap:10px;position:relative;margin:18px 0 2px}
+.mon-group:first-of-type{margin-top:6px}
+.mon-group h4{font-size:1rem;font-weight:700;color:var(--gold2);line-height:1.6}
+.mon-group .g-total{margin-inline-start:auto;flex:none;font-size:.8rem;font-weight:700;color:var(--gold2);
+  background:rgba(225,154,47,.13);border:1px solid var(--line);border-radius:99px;padding:2px 12px;line-height:1.7}
+.mon-row{display:flex;align-items:flex-start;gap:13px;padding:14px 2px;border-bottom:1px solid var(--line2);position:relative;transition:opacity .3s}
 .mon-row:last-of-type{border-bottom:none}
+.mon-row.stopped{opacity:.48}
 .mon-row .app-ic{width:46px;height:46px;border-radius:15px;flex:none;display:grid;place-items:center;
-  border:1px solid var(--line2);font-weight:700;font-size:1.05rem}
-.mon-row>div{flex:1;min-width:0}
-.mon-row b{display:block;font-size:1rem;line-height:1.6}
-.mon-row .sub{display:block;color:var(--muted);font-size:.84rem;font-weight:600;line-height:1.7}
-.mon-row .use{margin-inline-start:auto;text-align:end;flex:none;line-height:1.5}
-.mon-row .use b{color:var(--gold2);font-size:1.02rem}
-.mon-row .use span{color:var(--faint);font-size:.78rem;font-weight:700}
-.stop{flex:none;border:1px solid var(--line);background:rgba(225,154,47,.1);color:var(--gold2);
-  border-radius:99px;padding:7px 16px;font-weight:700;font-size:.88rem;line-height:1.6;min-height:40px}
+  border:1px solid var(--line2);font-weight:700;font-size:1.05rem;overflow:hidden}
+.mon-main{flex:1;min-width:0}
+.mon-line{display:flex;align-items:baseline;gap:10px;line-height:1.6}
+.mon-line b{font-size:1.02rem;white-space:nowrap}
+.mon-row .sub{display:block;color:var(--muted);font-size:.86rem;font-weight:600;line-height:1.7;margin-top:1px}
+.mon-row .use{margin-inline-start:auto;text-align:end;flex:none;color:var(--gold2);font-weight:700;font-size:1rem;white-space:nowrap}
+.mon-row .use span{color:var(--faint);font-size:.78rem}
+.mon-actions{display:flex;align-items:center;gap:8px;flex-wrap:wrap;margin-top:9px}
+.badge{flex:none;font-size:.8rem;font-weight:700;padding:4px 13px;border-radius:99px;line-height:1.7;white-space:nowrap}
+.badge.safe{background:rgba(63,174,122,.18);color:#5cc793;border:1px solid rgba(63,174,122,.4)}
+.badge.warn{background:rgba(225,154,47,.16);color:var(--gold2);border:1px solid rgba(225,154,47,.45)}
+.badge.danger{background:rgba(198,61,42,.2);color:#ff9d87;border:1px solid rgba(198,61,42,.5)}
+.stop,.details-btn{flex:none;border-radius:99px;padding:5px 15px;font-weight:700;font-size:.84rem;line-height:1.7;min-height:36px;cursor:pointer;font-family:inherit}
+.stop{border:1px solid var(--line);background:rgba(225,154,47,.1);color:var(--gold2)}
+.stop:hover{border-color:var(--gold)}
+.stop:disabled{cursor:default;opacity:.75}
+.details-btn{border:1px solid var(--line2);background:rgba(245,236,221,.04);color:var(--muted)}
+.details-btn:hover{color:var(--ink);border-color:var(--line)}
+.mon-detail{display:none;color:var(--muted);font-size:.9rem;line-height:1.85;margin-top:10px;
+  background:rgba(18,11,6,.42);border:1px solid var(--line2);border-radius:16px;padding:12px 15px}
+.mon-detail.open{display:block}
 .mon-note{position:relative;color:var(--faint);font-size:.88rem;font-weight:700;line-height:1.85;margin-top:16px}
 .detect{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:56px;position:relative}
 @media(max-width:860px){.detect{grid-template-columns:1fr}}
@@ -360,7 +371,7 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;line-height:1.5;margin:1
 .app-icon{width:96px;height:96px;margin:0 auto 8px;border-radius:26px;position:relative;overflow:hidden;
   background:#171009;border:1px solid var(--line);
   box-shadow:0 30px 60px -24px rgba(0,0,0,.8)}
-@media(max-width:560px){.mon-panel{padding:20px 18px}.mon-row{gap:10px}.stop{padding:6px 12px}.ram-legend{gap:10px}}
+@media(max-width:560px){.mon-panel{padding:20px 16px}.mon-row{gap:10px}.mon-row .app-ic{width:42px;height:42px}.stop,.details-btn{padding:4px 12px}.badge{padding:3px 11px}.ram-legend{gap:10px}}
 @media(prefers-reduced-motion:reduce){.live i{animation:none}.ram-bar i{transition:none}}
 
 .themes{background:linear-gradient(180deg,var(--bg),#170e06 30%,#170e06 70%,var(--bg))}
@@ -603,7 +614,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                 <button class="scan-btn" type="button" tabindex="-1">نظّف المحدد</button>
               </div>
             </div>
-            <div class="floatbar" ><span class="fb-dots"><i style="background:#c63d2a"></i><i style="background:#e8a33d"></i><i style="background:#2e7d5b"></i><i style="background:#efe3c8"></i><i style="background:#c63d2a"></i><i style="background:#e8a33d"></i><i style="background:#2e7d5b"></i><i style="background:#efe3c8"></i></span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg>الإعدادات</span></div>
+            <div class="floatbar" ><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>الإعدادات</span></div>
           </div>
         </div>
 
@@ -618,7 +629,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
             <div class="scr-body">
               <div class="scard ringbox">
                 <div class="ring">
-                  <svg width="118" height="118" viewBox="0 0 96 96">
+                  <svg width="156" height="156" viewBox="0 0 96 96">
                     <defs><linearGradient id="ringGrad" x1="0" y1="0" x2="1" y2="1">
                       <stop offset="0" stop-color="#f2b64f"/><stop offset="1" stop-color="#c96a1e"/>
                     </linearGradient></defs>
@@ -626,7 +637,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                     <circle id="ringArc" cx="48" cy="48" r="40" fill="none" stroke="url(#ringGrad)" stroke-width="13"
                       stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"/>
                   </svg>
-                  <div class="pct"><b><span id="ringPct">0</span>%</b><span class="cap">المتبقي 140<br>من 225 جيجابايت</span></div>
+                  <div class="pct"><b><span id="ringPct">0</span>%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><br>من أصل 225 جيجابايت</span></div>
                 </div>
                 <div class="segbar" aria-hidden="true"><i class="s1" style="width:40%"></i><i class="s2" style="width:30%"></i><i class="s3" style="width:20%"></i><i class="s4" style="width:10%"></i></div>
                 <div class="legend">
@@ -638,7 +649,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
               </div>
               <div class="scard clean-card">
                 <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-6.5 18M12 3l6.5 18M9.8 21 11 11.5M14.2 21 13 11.5"/></svg></span>
-                <div><b>قابلة للتنظيف:<br>38.4 جيجابايت</b><span>حددنا لك الآمن بس: 231 ملف</span></div>
+                <div><b>قابلة للتنظيف:<br>38.4 جيجابايت</b><span>الآمن محدد لك: 231 ملف</span></div>
                 <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
               </div>
               <div class="scr-btns">
@@ -646,7 +657,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                 <button class="scan-btn outline" type="button" id="heroScan">فحص جديد</button>
               </div>
             </div>
-            <div class="floatbar" ><span class="fb-dots"><i style="background:#c63d2a"></i><i style="background:#e8a33d"></i><i style="background:#2e7d5b"></i><i style="background:#efe3c8"></i><i style="background:#c63d2a"></i><i style="background:#e8a33d"></i><i style="background:#2e7d5b"></i><i style="background:#efe3c8"></i></span><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg>الإعدادات</span></div>
+            <div class="floatbar" ><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>الإعدادات</span></div>
           </div>
         </div>
       </div>
@@ -749,7 +760,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
           </div>
           <div>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M9.5 9.5h5v5h-5z" fill="currentColor" stroke="none"/></svg>
-            <div><b>إيقاف من الخلفية</b><span>زر إيقاف لكل تطبيق. الإيقاف الكامل يحتاج روت أو Shizuku، وبدونهما يعرض لك اللي يقدر عليه أندرويد.</span></div>
+            <div><b>شارات أمان واضحة</b><span>كل صف عليه شارة: آمن للإيقاف، انتبه قبل الإيقاف، أو لا توقفه. وزر «تفاصيل كاملة» يشرح وش هو التطبيق وليش. واللي لا توقفه ما له زر إيقاف أصلًا. الإيقاف الكامل يحتاج روت أو Shizuku.</span></div>
           </div>
           <div>
             <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round"><path d="M4 19V10M10 19V5M16 19v-8M22 19H2"/></svg>
@@ -760,42 +771,57 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       <div class="mon-panel reveal" aria-label="نموذج لقائمة مراقبة الخلفية">
         <div class="diamonds"></div>
         <div class="mon-head">
-          <h3>تطبيقات الخلفية</h3>
+          <h3>وش شغال في الخلفية</h3>
           <span class="live"><i></i> مباشر</span>
         </div>
         <div class="ram">
-          <div class="ram-top"><b>ذاكرة الجوال</b><span class="free">الحرة <span id="ramFree">2.9</span> جيجابايت</span></div>
+          <div class="ram-top"><b>الذاكرة المتاحة</b><span style="color:var(--faint);font-weight:700;font-size:.86rem">من أصل 12 جيجابايت</span><span class="free"><span id="ramFree">2.9</span> جيجابايت حرة</span></div>
           <div class="ram-bar" aria-hidden="true"><i id="ramUsedBar" style="width:62%;background:var(--gold)"></i><i style="width:14%;background:var(--red)"></i><i style="flex:1;background:rgba(63,174,122,.55)"></i></div>
           <div class="ram-legend">
             <span><i style="background:var(--gold)"></i>تطبيقاتك <b id="ramUsed">7.4</b> جيجابايت</span>
             <span><i style="background:var(--red)"></i>النظام 1.7 جيجابايت</span>
-            <span><i style="background:var(--green)"></i>حرة</span>
+            <span><i style="background:var(--green)"></i>حرة 2.9 جيجابايت</span>
           </div>
         </div>
-        <div class="mon-tabs" aria-hidden="true"><span class="on">تطبيقات المستخدم</span><span>خدمات</span><span>النظام</span></div>
+
+        <div class="mon-group"><h4>شغالة الحين · تطبيقاتك</h4><span class="g-total"><span id="gApps">2.0</span> جيجابايت</span></div>
         <div class="mon-row">
-          <span class="app-ic" style="background:rgba(63,174,122,.16);color:#5cc793"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/></svg></span>
-          <div><b>واتس آب</b><span class="sub">تطبيق مستخدم · خدمتان شغالة</span></div>
-          <span class="use"><b><span class="live-num" data-base="412">412</span></b><span> ميجابايت</span></span>
-          <button class="stop" type="button" tabindex="-1">إيقاف</button>
+          <span class="app-ic" style="background:linear-gradient(140deg,#f9ce34,#ee2a7b 55%,#6228d7);color:#fff;border:none"><svg width="23" height="23" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2"><rect x="3" y="3" width="18" height="18" rx="5.5"/><circle cx="12" cy="12" r="4"/><circle cx="17.2" cy="6.8" r="1.15" fill="currentColor" stroke="none"/></svg></span>
+          <div class="mon-main">
+            <div class="mon-line"><b><bdi>Instagram</bdi></b><span class="use">1.5 <span>جيجابايت</span></span></div>
+            <span class="sub">4 عمليات · 6 خدمات شغالة</span>
+            <div class="mon-actions"><span class="badge safe">آمن للإيقاف</span><button class="stop" type="button">إيقاف</button><button class="details-btn" type="button" aria-expanded="false">تفاصيل كاملة</button></div>
+            <p class="mon-detail">تطبيق عادي ثبّته أنت، مو من أساسيات النظام. إيقافه يسكّر خدماته اللي بالخلفية، ويرجع يشتغل يوم تفتحه.</p>
+          </div>
         </div>
         <div class="mon-row">
-          <span class="app-ic" style="background:rgba(225,154,47,.14);color:var(--gold)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="9"/><path d="M3 12h18M12 3a14 14 0 0 1 0 18M12 3a14 14 0 0 0 0 18"/></svg></span>
-          <div><b>المتصفح</b><span class="sub">تطبيق مستخدم · آخر استخدام قبل 4 دقائق</span></div>
-          <span class="use"><b><span class="live-num" data-base="638">638</span></b><span> ميجابايت</span></span>
-          <button class="stop" type="button" tabindex="-1">إيقاف</button>
+          <span class="app-ic" style="background:#c63d2a;color:#fff;border:none"><svg width="22" height="22" viewBox="0 0 24 24" fill="currentColor"><path d="M8 5.5v13l11-6.5Z"/></svg></span>
+          <div class="mon-main">
+            <div class="mon-line"><b><bdi>YouTube</bdi></b><span class="use"><span class="live-num" data-base="540" data-group="apps">540</span> <span>ميجابايت</span></span></div>
+            <span class="sub">عملية وحدة · خدمة تشغيل بالخلفية</span>
+            <div class="mon-actions"><span class="badge safe">آمن للإيقاف</span><button class="stop" type="button">إيقاف</button><button class="details-btn" type="button" aria-expanded="false">تفاصيل كاملة</button></div>
+            <p class="mon-detail">تطبيق عادي ثبّته أنت. إيقافه يوقف التشغيل بالخلفية، ويرجع يشتغل يوم تفتحه.</p>
+          </div>
+        </div>
+
+        <div class="mon-group"><h4>نظام وخدمات</h4><span class="g-total"><span id="gSys">935</span> ميجابايت</span></div>
+        <div class="mon-row">
+          <span class="app-ic" style="background:rgba(63,174,122,.16);color:#5cc793"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 8h9M17 8h3M4 16h3M11 16h9"/><circle cx="15" cy="8" r="2.2"/><circle cx="9" cy="16" r="2.2"/></svg></span>
+          <div class="mon-main">
+            <div class="mon-line"><b><bdi>System UI</bdi></b><span class="use"><span class="live-num" data-base="482" data-group="sys">482</span> <span>ميجابايت</span></span></div>
+            <span class="sub">واجهة النظام والإشعارات · 5 خدمات شغالة</span>
+            <div class="mon-actions"><span class="badge danger">لا توقفه</span><button class="details-btn" type="button" aria-expanded="false">تفاصيل كاملة</button></div>
+            <p class="mon-detail">واجهة النظام نفسها: الشريط العلوي والإشعارات وشاشة القفل وأزرار التنقل. إيقافها يطفي الواجهة، فما نعرض زر إيقاف لها أصلًا.</p>
+          </div>
         </div>
         <div class="mon-row">
-          <span class="app-ic" style="background:rgba(200,64,42,.16);color:#e0705a"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M6 9a6 6 0 0 1 12 0c0 5 2 6 2 6H4s2-1 2-6"/><path d="M10 19a2 2 0 0 0 4 0"/></svg></span>
-          <div><b>خدمة الإشعارات</b><span class="sub">خدمة نظام · شغالة الحين</span></div>
-          <span class="use"><b><span class="live-num" data-base="186">186</span></b><span> ميجابايت</span></span>
-          <button class="stop" type="button" tabindex="-1">إيقاف</button>
-        </div>
-        <div class="mon-row">
-          <span class="app-ic" style="background:rgba(201,180,141,.14);color:var(--muted)"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-2.6-6.3M21 4v5h-5"/></svg></span>
-          <div><b>مزامنة النظام</b><span class="sub">النظام · آخر استخدام الحين</span></div>
-          <span class="use"><b><span class="live-num" data-base="94">94</span></b><span> ميجابايت</span></span>
-          <button class="stop" type="button" tabindex="-1">إيقاف</button>
+          <span class="app-ic" style="background:#f5ecdd;color:#241708;border:none"><svg width="22" height="22" viewBox="0 0 24 24"><circle cx="7" cy="7" r="3.2" fill="#c63d2a"/><rect x="13.5" y="3.8" width="6.4" height="6.4" rx="1.8" fill="#241708"/><rect x="3.8" y="13.5" width="6.4" height="6.4" rx="1.8" fill="#241708"/><circle cx="16.7" cy="16.7" r="3.2" fill="#241708"/></svg></span>
+          <div class="mon-main">
+            <div class="mon-line"><b><bdi>Nothing Launcher</bdi></b><span class="use"><span class="live-num" data-base="453" data-group="sys">453</span> <span>ميجابايت</span></span></div>
+            <span class="sub">مشغّل الواجهة الرئيسية · خدمتان شغالة</span>
+            <div class="mon-actions"><span class="badge warn">انتبه قبل الإيقاف</span><button class="stop" type="button">إيقاف</button><button class="details-btn" type="button" aria-expanded="false">تفاصيل كاملة</button></div>
+            <p class="mon-detail">هذا مشغّل الشاشة الرئيسية بجوالك. إيقافه ممكن يعلّق التنقل أو يرجّعك لواجهة ثانية، فانتبه قبل ما توقفه.</p>
+          </div>
         </div>
         <p class="mon-note">الأرقام هنا نموذج للعرض. بالتطبيق تجيك من جوالك نفسه، وبحدود اللي يعرضه أندرويد فعليًا.</p>
       </div>
@@ -862,7 +888,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
               <div class="scr-body">
                 <div class="scard ringbox">
                 <div class="ring">
-                  <svg width="118" height="118" viewBox="0 0 96 96">
+                  <svg width="156" height="156" viewBox="0 0 96 96">
                     <defs><linearGradient id="themeGrad" x1="0" y1="0" x2="1" y2="1">
                       <stop offset="0" stop-color="#f2b64f"/><stop offset="1" stop-color="#c96a1e"/>
                     </linearGradient></defs>
@@ -870,7 +896,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                     <circle id="themeArc" cx="48" cy="48" r="40" fill="none" stroke="url(#themeGrad)" stroke-width="13"
                       stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="158"/>
                   </svg>
-                  <div class="pct"><b>37%</b><span class="cap">المتبقي 140<br>من 225 جيجابايت</span></div>
+                  <div class="pct"><b>37%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><br>من أصل 225 جيجابايت</span></div>
                 </div>
                 <div class="segbar" aria-hidden="true"><i class="s1" style="width:40%"></i><i class="s2" style="width:30%"></i><i class="s3" style="width:20%"></i><i class="s4" style="width:10%"></i></div>
                 <div class="legend">
@@ -882,7 +908,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
               </div>
                 <div class="scard clean-card">
                 <span class="ic"><svg width="21" height="21" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="m12 3-6.5 18M12 3l6.5 18M9.8 21 11 11.5M14.2 21 13 11.5"/></svg></span>
-                <div><b>قابلة للتنظيف:<br>38.4 جيجابايت</b><span>حددنا لك الآمن بس: 231 ملف</span></div>
+                <div><b>قابلة للتنظيف:<br>38.4 جيجابايت</b><span>الآمن محدد لك: 231 ملف</span></div>
                 <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
               </div>
                 <div class="shape-row" aria-hidden="true">
@@ -894,10 +920,10 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                   <button class="scan-btn" type="button" tabindex="-1">فحص جديد</button>
                 </div>
               </div>
-              <div class="floatbar" id="themeBar"><span class="fb-dots"><i style="background:#c63d2a"></i><i style="background:#e8a33d"></i><i style="background:#2e7d5b"></i><i style="background:#efe3c8"></i><i style="background:#c63d2a"></i><i style="background:#e8a33d"></i><i style="background:#2e7d5b"></i><i style="background:#efe3c8"></i></span><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="12" cy="12" r="4"/><path d="M12 2.5v2.5M12 19v2.5M2.5 12H5M19 12h2.5M5 5l1.8 1.8M17.2 17.2 19 19M19 5l-1.8 1.8M6.8 17.2 5 19"/></svg>الإعدادات</span></div>
+              <div class="floatbar" id="themeBar"><span class="fb-item on"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="m4 11 8-7 8 7v9a1 1 0 0 1-1 1h-5v-6h-4v6H5a1 1 0 0 1-1-1Z"/></svg>الرئيسية</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><path d="M3 7a2 2 0 0 1 2-2h4l2 2h8a2 2 0 0 1 2 2v9a2 2 0 0 1-2 2H5a2 2 0 0 1-2-2Z"/></svg>الملفات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6h16M9 6V4h6v2m-8 0 1 14h8l1-14"/></svg>المهملات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><circle cx="8" cy="15" r="4.5"/><path d="m11.2 11.8 8.3-8.3M17 6l3 3M14.5 8.5l2.5 2.5"/></svg>الصلاحيات</span><span class="fb-item"><svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12.22 2h-.44a2 2 0 0 0-2 2v.18a2 2 0 0 1-1 1.73l-.43.25a2 2 0 0 1-2 0l-.15-.08a2 2 0 0 0-2.73.73l-.22.38a2 2 0 0 0 .73 2.73l.15.1a2 2 0 0 1 1 1.72v.51a2 2 0 0 1-1 1.74l-.15.09a2 2 0 0 0-.73 2.73l.22.38a2 2 0 0 0 2.73.73l.15-.08a2 2 0 0 1 2 0l.43.25a2 2 0 0 1 1 1.73V20a2 2 0 0 0 2 2h.44a2 2 0 0 0 2-2v-.18a2 2 0 0 1 1-1.73l.43-.25a2 2 0 0 1 2 0l.15.08a2 2 0 0 0 2.73-.73l.22-.39a2 2 0 0 0-.73-2.73l-.15-.08a2 2 0 0 1-1-1.74v-.5a2 2 0 0 1 1-1.74l.15-.09a2 2 0 0 0 .73-2.73l-.22-.38a2 2 0 0 0-2.73-.73l-.15.08a2 2 0 0 1-2 0l-.43-.25a2 2 0 0 1-1-1.73V4a2 2 0 0 0-2-2z"/><circle cx="12" cy="12" r="3"/></svg>الإعدادات</span></div>
             </div>
           </div>
-          <p class="glass-note" id="themeNote">نقشة سدو وشريط مثلثات، وبار عائم بنقاط ملوّنة وحدّ ذهبي</p>
+          <p class="glass-note" id="themeNote">نقشة سدو وشريط مثلثات متصل، وبار عائم بحدّ ذهبي</p>
         </div>
       </div>
     </div>
@@ -1179,20 +1205,41 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
   var ramBar = document.getElementById("ramUsedBar");
   if (liveNums.length && !reduced) {
     setInterval(function(){
-      var total = 0;
+      var total = 0, sysTotal = 0, appsTotal = 1500;
       liveNums.forEach(function(el){
         var base = parseInt(el.getAttribute("data-base"), 10);
         var v = base + Math.round((Math.random() - 0.5) * base * 0.08);
         el.textContent = v;
         total += v;
+        if (el.getAttribute("data-group") === "sys") sysTotal += v; else appsTotal += v;
       });
-      var used = 6.1 + total / 1000;
+      var gSys = document.getElementById("gSys");
+      var gApps = document.getElementById("gApps");
+      if (gSys) gSys.textContent = sysTotal;
+      if (gApps) gApps.textContent = (appsTotal / 1000).toFixed(1);
+      var used = 5.9 + total / 1000;
       var free = 12 - used - 1.7;
       if (ramUsed) ramUsed.textContent = used.toFixed(1);
       if (ramFree) ramFree.textContent = free.toFixed(1);
       if (ramBar) ramBar.style.width = (used / 12 * 100).toFixed(1) + "%";
     }, 2400);
   }
+
+  document.querySelectorAll(".details-btn").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      var detail = btn.closest(".mon-main").querySelector(".mon-detail");
+      var open = detail.classList.toggle("open");
+      btn.setAttribute("aria-expanded", open ? "true" : "false");
+      btn.textContent = open ? "إخفاء التفاصيل" : "تفاصيل كاملة";
+    });
+  });
+  document.querySelectorAll(".mon-row .stop").forEach(function(btn){
+    btn.addEventListener("click", function(){
+      btn.closest(".mon-row").classList.add("stopped");
+      btn.textContent = "أُوقف";
+      btn.disabled = true;
+    });
+  });
 
   var items = ["تنظيف واتس آب وتيليجرام","ملفات وصور مكررة ومتشابهة","تقرير قبل الحذف","مهملات تقدر تسترجع منها",
     "مراقبة خلفية حية","اكتشاف روت ذكي","تنظيف عميق بالروت أو Shizuku","ثلاثة ثيمات","بدون إعلانات","بدون إنترنت"];
@@ -1246,7 +1293,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
 
   var themes = {
     sadu: { name: "سدو", arc: "url(#themeGrad)",
-      note: "نقشة سدو وشريط مثلثات، وبار عائم بنقاط ملوّنة وحدّ ذهبي" },
+      note: "نقشة سدو وشريط مثلثات متصل، وبار عائم بحدّ ذهبي" },
     material: { name: "ألوان جوالك", arc: "#cfa8e8",
       note: "ألوان خلفيتك، وأزرار ومؤشرات بأشكال Material You" },
     glass: { name: "الزجاج السائل", arc: "#ffffff",
