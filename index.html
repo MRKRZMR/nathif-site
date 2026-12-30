@@ -547,12 +547,17 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
 #themeScr[data-theme="glass"]{--s-card:rgba(255,255,255,.15);--s-acc:#6fe3cf;--s-acc2:#c9fff3;background:radial-gradient(280px 220px at 85% 8%,rgba(111,227,207,.55),transparent 68%),radial-gradient(300px 280px at 8% 68%,rgba(200,90,23,.5),transparent 70%),linear-gradient(165deg,#0d1b1e,#12333a 55%,#0d1b1e)}
 #themeScr[data-theme="glass"] .scan-btn{color:#052620;background:linear-gradient(180deg,#c9fff3,#6fe3cf)}
 /* ring text balanced like app: equal lines, centered inside circle */
-.ring{width:170px;height:170px}
-.ring svg{width:170px;height:170px;display:block}
-.ring .pct{inset:0;padding:0 16px;text-align:center;gap:3px}
-.ring .pct b{font-size:1.8rem;line-height:1.15}
-.ring .pct .cap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:1px;width:100%;white-space:normal}
-.ring .pct .cap .cap-a,.ring .pct .cap .cap-b{display:block;width:100%;text-align:center;white-space:nowrap;font-size:.7rem;line-height:1.6;font-weight:600}
+.ring{width:186px;height:186px}
+.ring svg{width:186px;height:186px;display:block}
+.ring .pct{inset:0;padding:0 14px;text-align:center;gap:4px;justify-content:center}
+.ring .pct b{font-size:2.28rem;line-height:1.08;font-weight:800;letter-spacing:0}
+.ring .pct .cap{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:2px;width:100%;white-space:normal}
+.ring .pct .cap .cap-a,.ring .pct .cap .cap-b{display:block;width:100%;text-align:center;white-space:nowrap;font-size:.76rem;line-height:1.55;font-weight:600}
+.segbar{height:9px;margin-top:14px}
+.legend{gap:13px 20px;margin-top:14px}
+.legend>div{min-width:0}
+.legend .lg-top{font-size:.74rem;line-height:1.65;gap:7px}
+.legend .lg-size{font-size:.82rem;line-height:1.65;margin-inline-start:16px;margin-top:1px}
 .ring .pct .cap .cap-a{color:var(--s-ink)}
 .ring .pct .cap .cap-b{color:var(--s-muted)}
 </style>
@@ -664,14 +669,14 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                     <circle id="ringArc" cx="48" cy="48" r="40" fill="none" stroke="url(#ringGrad)" stroke-width="13"
                       stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="251"/>
                   </svg>
-                  <div class="pct"><b><span id="ringPct">0</span>%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><span class="cap-b">من أصل 225 جيجابايت</span></span></div>
+                  <div class="pct"><b><span id="ringPct">0</span>%</b><span class="cap"><span class="cap-a">المتبقي 139 جيجابايت</span><span class="cap-b">من أصل 225 جيجابايت</span></span></div>
                 </div>
-                <div class="segbar" aria-hidden="true"><i class="s1" style="width:40%"></i><i class="s2" style="width:30%"></i><i class="s3" style="width:20%"></i><i class="s4" style="width:10%"></i></div>
+                <div class="segbar" aria-hidden="true"><i class="s1" style="width:68%"></i><i class="s2" style="width:20%"></i><i class="s3" style="width:7%"></i><i class="s4" style="width:5%"></i></div>
                 <div class="legend">
-                  <div><span class="lg-top"><i class="d1"></i>ملفات مكررة</span><span class="lg-size">14.1 جيجابايت</span></div>
-                  <div><span class="lg-top"><i class="d2"></i>وسائط واتس آب</span><span class="lg-size">10.4 جيجابايت</span></div>
-                  <div><span class="lg-top"><i class="d3"></i>ملفات تثبيت APK</span><span class="lg-size">7.0 جيجابايت</span></div>
-                  <div><span class="lg-top"><i class="d4"></i>ملفات كبيرة</span><span class="lg-size">3.6 جيجابايت</span></div>
+                  <div><span class="lg-top"><i class="d1"></i>وسائط واتس آب</span><span class="lg-size">10.2 جيجابايت</span></div>
+                  <div><span class="lg-top"><i class="d2"></i>ملفات كبيرة</span><span class="lg-size">2.9 جيجابايت</span></div>
+                  <div><span class="lg-top"><i class="d3"></i>ملفات تثبيت APK</span><span class="lg-size">588 ميجابايت</span></div>
+                  <div><span class="lg-top"><i class="d4"></i>مجلد التنزيلات</span><span class="lg-size">349 ميجابايت</span></div>
                 </div>
               </div>
               <div class="scard clean-card">
@@ -921,16 +926,16 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                     </linearGradient></defs>
                     <circle cx="48" cy="48" r="40" fill="none" stroke="#5C3A21" stroke-width="13"/>
                     <circle id="themeArc" cx="48" cy="48" r="40" fill="none" stroke="url(#themeGrad)" stroke-width="13"
-                      stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="158"/>
+                      stroke-linecap="round" stroke-dasharray="251" stroke-dashoffset="156"/>
                   </svg>
-                  <div class="pct"><b>37%</b><span class="cap"><span class="cap-a">المتبقي 140 جيجابايت</span><span class="cap-b">من أصل 225 جيجابايت</span></span></div>
+                  <div class="pct"><b>38%</b><span class="cap"><span class="cap-a">المتبقي 139 جيجابايت</span><span class="cap-b">من أصل 225 جيجابايت</span></span></div>
                 </div>
-                <div class="segbar" aria-hidden="true"><i class="s1" style="width:40%"></i><i class="s2" style="width:30%"></i><i class="s3" style="width:20%"></i><i class="s4" style="width:10%"></i></div>
+                <div class="segbar" aria-hidden="true"><i class="s1" style="width:68%"></i><i class="s2" style="width:20%"></i><i class="s3" style="width:7%"></i><i class="s4" style="width:5%"></i></div>
                 <div class="legend">
-                  <div><span class="lg-top"><i class="d1"></i>ملفات مكررة</span><span class="lg-size">14.1 جيجابايت</span></div>
-                  <div><span class="lg-top"><i class="d2"></i>وسائط واتس آب</span><span class="lg-size">10.4 جيجابايت</span></div>
-                  <div><span class="lg-top"><i class="d3"></i>ملفات تثبيت APK</span><span class="lg-size">7.0 جيجابايت</span></div>
-                  <div><span class="lg-top"><i class="d4"></i>ملفات كبيرة</span><span class="lg-size">3.6 جيجابايت</span></div>
+                  <div><span class="lg-top"><i class="d1"></i>وسائط واتس آب</span><span class="lg-size">10.2 جيجابايت</span></div>
+                  <div><span class="lg-top"><i class="d2"></i>ملفات كبيرة</span><span class="lg-size">2.9 جيجابايت</span></div>
+                  <div><span class="lg-top"><i class="d3"></i>ملفات تثبيت APK</span><span class="lg-size">588 ميجابايت</span></div>
+                  <div><span class="lg-top"><i class="d4"></i>مجلد التنزيلات</span><span class="lg-size">349 ميجابايت</span></div>
                 </div>
               </div>
                 <div class="scard clean-card">
@@ -938,11 +943,6 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                 <div><b>قابلة للتنظيف:<br>38.4 جيجابايت</b><span>الآمن محدد لك: 231 ملف</span></div>
                 <svg class="chev" width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"><path d="m14.5 5.5-6.5 6.5 6.5 6.5"/></svg>
               </div>
-                <div class="shape-row" aria-hidden="true">
-                  <div class="segctl"><span class="on">فحص</span><span>تنظيف</span></div>
-                  <span class="sw-label">الفحص التلقائي</span>
-                  <span class="switch on"><i></i></span>
-                </div>
                 <div class="scr-btns">
                   <button class="scan-btn" type="button" tabindex="-1">فحص جديد</button>
                 </div>
@@ -1282,7 +1282,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
 
   var arc = document.getElementById("ringArc");
   var pct = document.getElementById("ringPct");
-  var CIRC = 251, TARGET = 37;
+  var CIRC = 251, TARGET = 38;
   function animateRing(){
     if (reduced) {
       arc.style.strokeDashoffset = CIRC * (1 - TARGET / 100);
