@@ -420,6 +420,40 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;line-height:1.5;margin:1
 .road-parts span{border:1px solid var(--line2);background:rgba(245,236,221,.04);border-radius:99px;
   padding:7px 16px;font-weight:700;color:var(--muted);font-size:.92rem}
 .road-more{font-size:1.42rem;font-weight:700;color:var(--ink);line-height:1.6}
+.beta{overflow:hidden}
+.beta-card{max-width:1020px;margin:0 auto;background:linear-gradient(160deg,var(--card2),var(--card));
+  border:1px solid var(--line);border-radius:34px;padding:52px;position:relative;overflow:hidden}
+.beta-card .diamonds{opacity:.28}
+.beta-grid{display:grid;grid-template-columns:1fr 1fr;gap:52px;position:relative;align-items:start}
+@media(max-width:860px){.beta-grid{grid-template-columns:1fr;gap:36px}.beta-card{padding:38px 24px}}
+.beta-status{display:inline-flex;align-items:center;gap:9px;border:1px solid rgba(225,154,47,.4);
+  background:rgba(225,154,47,.1);color:var(--gold2);border-radius:99px;padding:6px 16px;
+  font-weight:700;font-size:.9rem;line-height:1.7}
+.beta-status i{width:8px;height:8px;border-radius:50%;background:var(--gold);flex:none;
+  box-shadow:0 0 0 5px rgba(225,154,47,.16)}
+.beta-card h2{margin-top:18px}
+.beta-card .beta-lead{color:var(--muted);font-size:1.06rem;line-height:1.95}
+.beta-steps{display:flex;flex-direction:column;margin-top:30px}
+.beta-step{display:flex;gap:16px;padding:16px 0;border-bottom:1px solid var(--line2);align-items:flex-start}
+.beta-step:last-child{border-bottom:none;padding-bottom:0}
+.beta-step .n{font-family:"IBM Plex Mono",monospace;font-size:.85rem;font-weight:600;color:var(--gold);
+  border:1px solid var(--line);border-radius:99px;padding:2px 12px;flex:none;margin-top:3px;line-height:1.7}
+.beta-step b{display:block;font-size:1.05rem;line-height:1.65}
+.beta-step span{color:var(--muted);font-size:.97rem;line-height:1.85;display:block}
+.beta-form{background:rgba(18,11,6,.42);border:1px solid var(--line2);border-radius:26px;padding:28px}
+.beta-form h3{font-size:1.22rem;font-weight:700;line-height:1.65}
+.beta-form .form-note{color:var(--muted);font-size:.95rem;line-height:1.85;margin:4px 0 20px}
+.beta-form fieldset{border:none;display:flex;flex-direction:column;gap:16px}
+.beta-field{display:flex;flex-direction:column;gap:7px}
+.beta-field label{font-weight:700;font-size:.95rem;line-height:1.6}
+.beta-field input,.beta-field select{width:100%;min-height:54px;border-radius:16px;border:1px solid var(--line2);
+  background:rgba(245,236,221,.05);color:var(--faint);font-family:inherit;font-size:1rem;
+  padding:12px 16px;opacity:.72;cursor:not-allowed}
+.beta-field input::placeholder{color:var(--faint)}
+.beta-submit{width:100%;justify-content:center;background:rgba(225,154,47,.16);color:var(--gold2);
+  border:1px dashed rgba(225,154,47,.5);cursor:not-allowed;box-shadow:none}
+.beta-form .soon-note{text-align:center;color:var(--faint);font-weight:700;font-size:.9rem;
+  line-height:1.85;margin-top:14px}
 .faq{max-width:760px;margin:0 auto;display:flex;flex-direction:column;gap:12px}
 details{background:var(--bg2);border:1px solid var(--line2);border-radius:20px;padding:4px 24px}
 summary{cursor:pointer;font-weight:700;font-size:1.08rem;padding:17px 0;list-style:none;display:flex;justify-content:space-between;align-items:center;gap:14px;min-height:56px}
@@ -451,6 +485,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       <a href="#themes">الثيمات</a>
       <a href="#privacy">الخصوصية</a>
       <a href="#roadmap">القادم</a>
+      <a href="#beta">البيتا</a>
       <a href="#faq">أسئلة</a>
       <a class="nav-cta" href="#download">قريبًا</a>
     </div>
@@ -864,6 +899,68 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
         <div class="road-item reveal">
           <span class="road-dot more" aria-hidden="true"><i></i></span>
           <p class="road-more">والقادم أكثر..</p>
+        </div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="beta" id="beta">
+  <div class="wrap">
+    <div class="beta-card reveal">
+      <div class="diamonds"></div>
+      <div class="beta-grid">
+        <div>
+          <span class="beta-status"><i></i> التسجيل ما فتح بعد</span>
+          <h2>جرّب نظّف<br>قبل الإطلاق</h2>
+          <p class="beta-lead">نجهّز قسم البيتا من الحين، بس لسى ما خلصنا من مراحل التجربة الخاصة. متى خلصنا، نفتح التسجيل هنا وتبدأ دعوات التجربة.</p>
+          <div class="beta-steps">
+            <div class="beta-step">
+              <span class="n">01</span>
+              <div><b>تسجّل إذا فتح الباب</b><span>اسمك وبريدك ونوع جهازك، وبس.</span></div>
+            </div>
+            <div class="beta-step">
+              <span class="n">02</span>
+              <div><b>توصلك دعوة التجربة</b><span>نرسل لك رابط النسخة التجريبية على بريدك.</span></div>
+            </div>
+            <div class="beta-step">
+              <span class="n">03</span>
+              <div><b>تجرّب وترسل ملاحظاتك</b><span>وش ضبط معك، ووش يحتاج شغل قبل الإطلاق.</span></div>
+            </div>
+          </div>
+        </div>
+        <div class="beta-form" aria-label="نموذج التسجيل في البيتا">
+          <h3>التسجيل في البيتا</h3>
+          <p class="form-note">النموذج جاهز، وينفتح بعد ما نخلص مراحل التجربة.</p>
+          <form>
+            <fieldset disabled>
+              <div class="beta-field">
+                <label for="beta-name">الاسم</label>
+                <input id="beta-name" name="name" type="text" placeholder="اسمك" autocomplete="name">
+              </div>
+              <div class="beta-field">
+                <label for="beta-email">البريد الإلكتروني</label>
+                <input id="beta-email" name="email" type="email" placeholder="name@example.com" dir="ltr" style="text-align:end" autocomplete="email">
+              </div>
+              <div class="beta-field">
+                <label for="beta-device">نوع الجهاز</label>
+                <select id="beta-device" name="device">
+                  <option>اختر جهازك</option>
+                  <option>سامسونج</option>
+                  <option>شاومي</option>
+                  <option>هواوي</option>
+                  <option>ون بلس</option>
+                  <option>جوجل بكسل</option>
+                  <option>غيره</option>
+                </select>
+              </div>
+              <button class="btn beta-submit" type="submit">
+                <svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><rect x="5" y="11" width="14" height="9" rx="2"/><path d="M8 11V8a4 4 0 0 1 8 0v3"/></svg>
+                التسجيل يفتح قريبًا
+              </button>
+            </fieldset>
+          </form>
+          <p class="soon-note">الحين: تجربة خاصة · بعدها: البيتا</p>
         </div>
       </div>
     </div>
