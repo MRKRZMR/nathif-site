@@ -377,11 +377,18 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;line-height:1.5;margin:1
 .pro-card{max-width:760px;margin:0 auto;text-align:center;background:linear-gradient(165deg,var(--card2),var(--card));
   border:1px solid var(--line);border-radius:34px;padding:52px 34px;position:relative;overflow:hidden}
 .pro-card .diamonds{opacity:.3}
-.pro-price{font-size:3rem;font-weight:700;line-height:1.3;position:relative}
-.pro-price small{font-size:1.05rem;color:var(--muted);font-weight:700}
-.pro-feats{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin:26px 0 8px;position:relative}
-.pro-feats span{border:1px solid var(--line2);background:rgba(245,236,221,.04);border-radius:99px;
-  padding:8px 18px;font-weight:700;color:var(--muted);font-size:.95rem}
+.pro-price{font-size:3.4rem;font-weight:700;line-height:1.35;position:relative;margin-top:18px;color:var(--gold2)}
+.pro-price .riyal{height:.72em;width:auto;vertical-align:-.06em;margin-inline-start:.14em}
+.pro-price small{display:block;font-size:1.02rem;color:var(--muted);font-weight:700;line-height:1.8}
+.pro-feats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin:30px 0 10px;position:relative;text-align:start}
+@media(max-width:600px){.pro-feats{grid-template-columns:1fr}}
+.pro-feat{display:flex;gap:14px;align-items:flex-start;border:1px solid var(--line2);
+  background:rgba(245,236,221,.04);border-radius:20px;padding:18px}
+.pro-feat .ic{width:44px;height:44px;border-radius:14px;flex:none;display:grid;place-items:center;
+  background:rgba(225,154,47,.12);color:var(--gold);border:1px solid var(--line)}
+.pro-feat b{display:block;font-size:1.05rem;line-height:1.65}
+.pro-feat span{color:var(--muted);font-size:.94rem;line-height:1.85;display:block}
+.pro-note{color:var(--faint);font-weight:700;font-size:.92rem;position:relative;line-height:1.9}
 .roadmap{background:linear-gradient(180deg,var(--bg),#170e06 35%,#170e06 70%,var(--bg));overflow:hidden}
 .road-grid{display:grid;grid-template-columns:.82fr 1.18fr;gap:64px;align-items:start}
 @media(max-width:900px){.road-grid{grid-template-columns:1fr;gap:14px}}
@@ -784,16 +791,37 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       <div class="diamonds"></div>
       <span class="kicker">برو</span>
       <h2>مجاني، وبرو لمن يبغى أكثر</h2>
-      <p style="color:var(--muted);max-width:34em;margin:0 auto;position:relative">الأساسيات مجانية وبدون إعلانات. برو يضيف مزايا زيادة، وما ينقص من الأساسيات شي.</p>
-      <div class="pro-price" style="font-size:1.6rem">تفاصيل برو نعلنها وقت الإطلاق</div>
-      <div class="pro-feats">
-        <span>فحص مجدول متقدم</span>
-        <span>تنظيف تلقائي للآمن</span>
-        <span>تقارير مفصلة بالعربي</span>
-        <span>تخصيصات زيادة للثيمات</span>
-        <span>أداة للشاشة الرئيسية</span>
+      <p style="color:var(--muted);max-width:34em;margin:0 auto;position:relative">الأساسيات مجانية وبدون إعلانات، والتنظيف العميق متاح للكل مو بس برو. برو يضيف مزايا زيادة، وما ينقص من الأساسيات شي.</p>
+      <div class="pro-price">19<svg class="riyal" viewBox="0 0 1124.14 1256.39" fill="currentColor" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg>
+        <small>مرة واحدة · للأبد · مفتاح تفعيل يشتغل بدون إنترنت</small>
       </div>
-      <p style="color:var(--faint);font-weight:700;font-size:.92rem;position:relative">التنظيف العميق متاح للكل، مو بس برو.</p>
+      <div class="pro-feats">
+        <div class="pro-feat">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="18" height="16" rx="3"/><path d="M3 10h18M8 3v4M16 3v4"/></svg></span>
+          <div><b>فحص مجدول متقدم</b><span>مواعيد وقواعد مختلفة لكل قسم: واتس آب، الكاش، والتنزيلات.</span></div>
+        </div>
+        <div class="pro-feat">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3-6.5 18M12 3l6.5 18M9.8 21 11 11.5M14.2 21 13 11.5"/></svg></span>
+          <div><b>تنظيف تلقائي للآمن</b><span>الآمن بس يروح للمهملات بالخلفية، والباقي ما ينلمس.</span></div>
+        </div>
+        <div class="pro-feat">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M4 5h16M4 12h16M4 19h10"/></svg></span>
+          <div><b>تقارير مفصلة بالعربي</b><span>تقرير واضح بعد كل تنظيف: وش راح، وكم وفّرت بالضبط.</span></div>
+        </div>
+        <div class="pro-feat">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><circle cx="8.5" cy="10" r="1.3" fill="currentColor" stroke="none"/><circle cx="12" cy="7.5" r="1.3" fill="currentColor" stroke="none"/><circle cx="15.5" cy="10" r="1.3" fill="currentColor" stroke="none"/><path d="M12 21c4 0 9-2.7 9-9"/></svg></span>
+          <div><b>تخصيصات زيادة للثيمات</b><span>تعديلات أعمق على الألوان والشكل، فوق الثيمات الأساسية.</span></div>
+        </div>
+        <div class="pro-feat">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="3" y="3" width="8" height="8" rx="2.5"/><rect x="13" y="3" width="8" height="8" rx="2.5"/><rect x="3" y="13" width="8" height="8" rx="2.5"/><rect x="13" y="13" width="8" height="8" rx="2.5"/></svg></span>
+          <div><b>أداة للشاشة الرئيسية</b><span>حالة مساحتك وزر فحص سريع، من شاشتك الرئيسية على طول.</span></div>
+        </div>
+        <div class="pro-feat">
+          <span class="ic"><svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 3 2.7 5.6 6.1.8-4.4 4.3 1 6.1-5.4-2.9-5.4 2.9 1-6.1L3.2 9.4l6.1-.8Z"/></svg></span>
+          <div><b>دعم أولوية</b><span>تواصل مباشر مع المطوّر نفسه، ورد أسرع على ملاحظاتك.</span></div>
+        </div>
+      </div>
+      <p class="pro-note">كل شي قابل للتغيير الحين، وما يثبت إلا مع النسخة العامة.</p>
     </div>
   </div>
 </section>
