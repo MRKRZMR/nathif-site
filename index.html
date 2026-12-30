@@ -288,13 +288,27 @@ h2{font-size:clamp(1.9rem,4.4vw,2.9rem);font-weight:700;line-height:1.5;margin:1
 .wa-bars .bar i{display:block;height:100%;border-radius:99px;width:0;transition:width 1.2s cubic-bezier(.2,.8,.2,1)}
 .wa-bars .row b{color:var(--ink);text-align:end}
 .in .wa-bars .bar i{width:var(--w)}
-.dupes{display:flex;gap:10px;margin-top:20px}
-.dupe{flex:1;aspect-ratio:4/3;border-radius:16px;border:1px solid var(--line2);position:relative;overflow:hidden;
+.dup-groups{display:flex;flex-direction:column;gap:18px;margin-top:22px}
+.dup-head{display:flex;align-items:baseline;gap:9px;flex-wrap:wrap;margin-bottom:9px;line-height:1.6}
+.dup-head b{font-size:1rem;color:var(--ink)}
+.dup-head span{color:var(--muted);font-size:.88rem;font-weight:600}
+.dup-row{display:flex;align-items:center;gap:8px}
+.dup-eq{flex:none;width:22px;text-align:center;font-size:1.25rem;font-weight:700;color:var(--gold);line-height:1}
+.dup-eq.sim{color:var(--muted)}
+.dupe{flex:1;min-width:0;aspect-ratio:16/10;border-radius:16px;border:1px solid var(--line2);position:relative;overflow:hidden;
   background:linear-gradient(150deg,#3a2410,#241708)}
+.dupe.keep{border-color:rgba(92,199,147,.65)}
+.dupe.del-tile{border-color:rgba(224,112,90,.5)}
+.dupe.del-tile .sun,.dupe.del-tile::after{opacity:.45;filter:saturate(.55)}
 .dupe::after{content:"";position:absolute;inset:auto -20% -55% -20%;height:80%;border-radius:50%;
   background:radial-gradient(closest-side,rgba(225,154,47,.4),transparent)}
-.dupe .sun{position:absolute;top:16%;inset-inline-start:16%;width:26px;height:26px;border-radius:50%;background:var(--gold2)}
-.dupe .tag{position:absolute;bottom:9px;inset-inline-start:9px;z-index:2}
+.dupe.sim-b::after{inset:auto -45% -62% 5%}
+.dupe .sun{position:absolute;top:15%;inset-inline-start:15%;width:26px;height:26px;border-radius:50%;background:var(--gold2)}
+.dupe .sun.shift{top:30%;inset-inline-start:46%;width:20px;height:20px}
+.dupe .tag{position:absolute;bottom:8px;inset-inline-start:8px;z-index:2;font-size:.8rem;font-weight:700;
+  padding:3px 12px;border-radius:99px;line-height:1.7;white-space:nowrap}
+.dupe .tag.safe{background:#1c4a33;color:#82e6b3;border:1px solid rgba(92,199,147,.6)}
+.dupe .tag.del{background:#4d2417;color:#ffb59d;border:1px solid rgba(224,112,90,.6)}
 
 .themes{background:linear-gradient(180deg,var(--bg),#170e06 30%,#170e06 70%,var(--bg))}
 .theme-grid{display:grid;grid-template-columns:1fr 1fr;gap:56px;align-items:center}
@@ -476,7 +490,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
                   <span class="sz">14.1<small>جيجابايت</small></span>
                 </div>
                 <div class="res-row">
-                  <span class="ic" style="background:rgba(200,64,42,.16);color:#e0705a"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-16.6 4.6L3 21l4.5-1.3A9 9 0 0 1 21 12Z"/></svg></span>
+                  <span class="ic" style="background:rgba(200,64,42,.16);color:#e0705a"><svg width="19" height="19" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="m10.2 8.8 4.6 3.2-4.6 3.2Z" fill="currentColor" stroke="none"/></svg></span>
                   <div><b>وسائط واتس آب</b><span class="sub">مقاطع وصور · <span class="tag review">مراجعة</span></span></div>
                   <span class="sz">10.4<small>جيجابايت</small></span>
                 </div>
@@ -564,7 +578,7 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
     </div>
     <div class="bento">
       <article class="fcard wide reveal">
-        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-16.6 4.6L3 21l4.5-1.3A9 9 0 0 1 21 12Z"/></svg></span>
+        <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M7.9 20A9 9 0 1 0 4 16.1L2 22Z"/><path d="m10.2 8.8 4.6 3.2-4.6 3.2Z" fill="currentColor" stroke="none"/></svg></span>
         <h3>تنظيف واتس آب وتيليجرام</h3>
         <p>يفرز لك وسائط واتس آب وتيليجرام: مقاطع مرسلة ومستلمة، صور، وملفات صوتية. ونسخ المحادثات الاحتياطية ما تنعرض للحذف.</p>
         <div class="wa-bars">
@@ -576,10 +590,24 @@ footer{border-top:1px solid var(--line2);padding:38px 0 calc(38px + max(env(safe
       <article class="fcard reveal">
         <span class="ic"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round"><rect x="8" y="8" width="12" height="12" rx="3"/><path d="M16 8V6a3 3 0 0 0-3-3H6a3 3 0 0 0-3 3v7a3 3 0 0 0 3 3h2"/></svg></span>
         <h3>ملفات وصور مكررة ومتشابهة</h3>
-        <p>المكررة: نفس الملف منسوخ أكثر من مرة. والمتشابهة: صور شبه بعض، مثل لقطات متتالية أو لقطات شاشة متراكمة. يجمعها بمجموعات، يخلي الأصل أو الأوضح، والباقي يروح للمهملات. ونسخة وحدة على الأقل تبقى دائمًا.</p>
-        <div class="dupes" aria-hidden="true">
-          <div class="dupe"><span class="sun"></span><span class="tag safe">تبقى</span></div>
-          <div class="dupe"><span class="sun"></span><span class="tag review">تنحذف</span></div>
+        <p>يجمعها لك بمجموعات، يخلي الأصل أو الأوضح، والباقي يروح للمهملات. ونسخة وحدة على الأقل تبقى دائمًا.</p>
+        <div class="dup-groups">
+          <div>
+            <div class="dup-head"><b>مكررة</b><span>نفس الملف بالضبط، منسوخ أكثر من مرة</span></div>
+            <div class="dup-row" aria-hidden="true">
+              <div class="dupe keep"><span class="sun"></span><span class="tag safe">✓ تبقى</span></div>
+              <span class="dup-eq">=</span>
+              <div class="dupe del-tile"><span class="sun"></span><span class="tag del">✕ تنحذف</span></div>
+            </div>
+          </div>
+          <div>
+            <div class="dup-head"><b>متشابهة</b><span>شبه بعض، مو نفسها — مثل لقطات متتالية</span></div>
+            <div class="dup-row" aria-hidden="true">
+              <div class="dupe keep"><span class="sun"></span><span class="tag safe">✓ تبقى الأوضح</span></div>
+              <span class="dup-eq sim">≈</span>
+              <div class="dupe del-tile sim-b"><span class="sun shift"></span><span class="tag del">✕ تنحذف</span></div>
+            </div>
+          </div>
         </div>
       </article>
       <article class="fcard reveal">
