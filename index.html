@@ -30,6 +30,8 @@
   --dur-fast:160ms; --dur:320ms; --dur-slow:560ms;
   --wrap:72rem; --pad:clamp(1.25rem,4vw,2.5rem);
   --r-phone:2.4rem; --r-card:1.25rem;
+  --sadu-tile:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%27128%27%20height%3D%27128%27%20viewBox%3D%270%200%20128%20128%27%3E%3Cpath%20d%3D%27M0%200H128%27%20stroke%3D%27%239E2A2B%27%20stroke-opacity%3D%27.093%27%20stroke-width%3D%271.2%27%2F%3E%3Cpath%20d%3D%27M0%2064H128%27%20stroke%3D%27%232D4739%27%20stroke-opacity%3D%27.071%27%20stroke-width%3D%271.2%27%2F%3E%3Cpath%20d%3D%27M64%2032%2072%2032%2072%2040%2080%2040%2080%2048%2088%2048%2088%2056%2096%2056%2096%2064%2096%2072%2088%2072%2088%2080%2080%2080%2080%2088%2072%2088%2072%2096%2064%2096%2056%2096%2056%2088%2048%2088%2048%2080%2040%2080%2040%2072%2032%2072%2032%2064%2032%2056%2040%2056%2040%2048%2048%2048%2048%2040%2056%2040%2056%2032%2064%2032Z%27%20fill%3D%27none%27%20stroke%3D%27%23C68B2C%27%20stroke-opacity%3D%270.214%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M64%2040.96%2069.76%2040.96%2069.76%2046.72%2075.52%2046.72%2075.52%2052.48%2081.28%2052.48%2081.28%2058.24%2087.04%2058.24%2087.04%2064%2087.04%2069.76%2081.28%2069.76%2081.28%2075.52%2075.52%2075.52%2075.52%2081.28%2069.76%2081.28%2069.76%2087.04%2064%2087.04%2058.24%2087.04%2058.24%2081.28%2052.48%2081.28%2052.48%2075.52%2046.72%2075.52%2046.72%2069.76%2040.96%2069.76%2040.96%2064%2040.96%2058.24%2046.72%2058.24%2046.72%2052.48%2052.48%2052.48%2052.48%2046.72%2058.24%2046.72%2058.24%2040.96%2064%2040.96Z%27%20fill%3D%27none%27%20stroke%3D%27%232D4739%27%20stroke-opacity%3D%270.143%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M64%2048%2068%2048%2068%2052%2072%2052%2072%2056%2076%2056%2076%2060%2080%2060%2080%2064%2080%2068%2076%2068%2076%2072%2072%2072%2072%2076%2068%2076%2068%2080%2064%2080%2060%2080%2060%2076%2056%2076%2056%2072%2052%2072%2052%2068%2048%2068%2048%2064%2048%2060%2052%2060%2052%2056%2056%2056%2056%2052%2060%2052%2060%2048%2064%2048Z%27%20fill%3D%27none%27%20stroke%3D%27%239E2A2B%27%20stroke-opacity%3D%270.198%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M64%2055.68%2066.08%2055.68%2066.08%2057.76%2068.16%2057.76%2068.16%2059.84%2070.24%2059.84%2070.24%2061.92%2072.32%2061.92%2072.32%2064%2072.32%2066.08%2070.24%2066.08%2070.24%2068.16%2068.16%2068.16%2068.16%2070.24%2066.08%2070.24%2066.08%2072.32%2064%2072.32%2061.92%2072.32%2061.92%2070.24%2059.84%2070.24%2059.84%2068.16%2057.76%2068.16%2057.76%2066.08%2055.68%2066.08%2055.68%2064%2055.68%2061.92%2057.76%2061.92%2057.76%2059.84%2059.84%2059.84%2059.84%2057.76%2061.92%2057.76%2061.92%2055.68%2064%2055.68Z%27%20fill%3D%27none%27%20stroke%3D%27%23F2ECE1%27%20stroke-opacity%3D%270.170%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M0%20-32%208%20-32%208%20-24%2016%20-24%2016%20-16%2024%20-16%2024%20-8%2032%20-8%2032%200%2032%208%2024%208%2024%2016%2016%2016%2016%2024%208%2024%208%2032%200%2032%20-8%2032%20-8%2024%20-16%2024%20-16%2016%20-24%2016%20-24%208%20-32%208%20-32%200%20-32%20-8%20-24%20-8%20-24%20-16%20-16%20-16%20-16%20-24%20-8%20-24%20-8%20-32%200%20-32Z%27%20fill%3D%27none%27%20stroke%3D%27%23C68B2C%27%20stroke-opacity%3D%270.214%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M0%20-23.04%205.76%20-23.04%205.76%20-17.28%2011.52%20-17.28%2011.52%20-11.52%2017.28%20-11.52%2017.28%20-5.76%2023.04%20-5.76%2023.04%20-1.77636e-15%2023.04%205.76%2017.28%205.76%2017.28%2011.52%2011.52%2011.52%2011.52%2017.28%205.76%2017.28%205.76%2023.04%201.77636e-15%2023.04%20-5.76%2023.04%20-5.76%2017.28%20-11.52%2017.28%20-11.52%2011.52%20-17.28%2011.52%20-17.28%205.76%20-23.04%205.76%20-23.04%201.77636e-15%20-23.04%20-5.76%20-17.28%20-5.76%20-17.28%20-11.52%20-11.52%20-11.52%20-11.52%20-17.28%20-5.76%20-17.28%20-5.76%20-23.04%20-1.77636e-15%20-23.04Z%27%20fill%3D%27none%27%20stroke%3D%27%232D4739%27%20stroke-opacity%3D%270.143%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M0%20-16%204%20-16%204%20-12%208%20-12%208%20-8%2012%20-8%2012%20-4%2016%20-4%2016%200%2016%204%2012%204%2012%208%208%208%208%2012%204%2012%204%2016%200%2016%20-4%2016%20-4%2012%20-8%2012%20-8%208%20-12%208%20-12%204%20-16%204%20-16%200%20-16%20-4%20-12%20-4%20-12%20-8%20-8%20-8%20-8%20-12%20-4%20-12%20-4%20-16%200%20-16Z%27%20fill%3D%27none%27%20stroke%3D%27%239E2A2B%27%20stroke-opacity%3D%270.198%27%20stroke-width%3D%271.6%27%2F%3E%3Cpath%20d%3D%27M0%20-8.32%202.08%20-8.32%202.08%20-6.24%204.16%20-6.24%204.16%20-4.16%206.24%20-4.16%206.24%20-2.08%208.32%20-2.08%208.32%200%208.32%202.08%206.24%202.08%206.24%204.16%204.16%204.16%204.16%206.24%202.08%206.24%202.08%208.32%200%208.32%20-2.08%208.32%20-2.08%206.24%20-4.16%206.24%20-4.16%204.16%20-6.24%204.16%20-6.24%202.08%20-8.32%202.08%20-8.32%200%20-8.32%20-2.08%20-6.24%20-2.08%20-6.24%20-4.16%20-4.16%20-4.16%20-4.16%20-6.24%20-2.08%20-6.24%20-2.08%20-8.32%200%20-8.32Z%27%20fill%3D%27none%27%20stroke%3D%27%23F2ECE1%27%20stroke-opacity%3D%270.170%27%20stroke-width%3D%271.6%27%2F%3E%3C%2Fsvg%3E");
+  --sadu-band:url("data:image/svg+xml,%3Csvg%20xmlns%3D%27http%3A%2F%2Fwww.w3.org%2F2000%2Fsvg%27%20width%3D%2796%27%20height%3D%2734%27%20viewBox%3D%270%200%2096%2034%27%3E%3Crect%20width%3D%2796%27%20height%3D%2734%27%20fill%3D%27%231C1917%27%2F%3E%3Cpath%20d%3D%27M0%200H96V3L90%2010L84%203L78%2010L72%203L66%2010L60%203L54%2010L48%203L42%2010L36%203L30%2010L24%203L18%2010L12%203L6%2010L0%203Z%27%20fill%3D%27%239E2A2B%27%2F%3E%3Cpath%20d%3D%27M0%2034H96V31L90%2024L84%2031L78%2024L72%2031L66%2024L60%2031L54%2024L48%2031L42%2024L36%2031L30%2024L24%2031L18%2024L12%2031L6%2024L0%2031Z%27%20fill%3D%27%232D4739%27%2F%3E%3Cpath%20d%3D%27M48%206L59%2017L48%2028L37%2017Z%27%20fill%3D%27%23C68B2C%27%2F%3E%3Cpath%20d%3D%27M48%209L56%2017L48%2025L40%2017Z%27%20fill%3D%27%231C1917%27%2F%3E%3Cpath%20d%3D%27M48%2011L54%2017L48%2023L42%2017Z%27%20fill%3D%27%239E2A2B%27%2F%3E%3Cpath%20d%3D%27M48%2014.5L50.5%2017L48%2019.5L45.5%2017Z%27%20fill%3D%27%23F2ECE1%27%2F%3E%3C%2Fsvg%3E");
 }
 *{margin:0;padding:0;box-sizing:border-box}
 html{scroll-behavior:smooth;overflow-x:clip}
@@ -47,10 +49,10 @@ h2{font-size:var(--t-h2);letter-spacing:-.01em}
 section{scroll-margin-top:4.5rem}
 
 /* sadu tile: stepped-diamond medallion, same motif as the app */
-.sadu-tile{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:96px 96px}
+.sadu-tile{background-image:var(--sadu-tile);background-size:128px 128px}
 /* woven strip: one SVG band, repeats cleanly at any width */
-.sadu-strip{height:14px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Crect width='28' height='14' fill='%231C1917'/%3E%3Cpath d='M0 14 7 3 14 14Z' fill='%238C2B2E'/%3E%3Cpath d='M14 14 21 3 28 14Z' fill='%232D4739'/%3E%3Cpath d='M7 14 10.5 8 14 14Z' fill='%23C68B2C'/%3E%3C/svg%3E") repeat-x left center/28px 14px}
-.sadu-strip.thin{height:10px;background-size:20px 10px}
+.sadu-strip{height:26px;flex:none;background:var(--sadu-band) repeat-x center/73px 26px}
+.sadu-strip.thin{height:20px;background-size:56px 20px}
 
 /* ---- nav: plain sticky bar, sits in the flow, never over the hero ---- */
 .nav{position:sticky;top:0;z-index:50;background:var(--charcoal);color:var(--on-dark);
@@ -97,7 +99,7 @@ section{scroll-margin-top:4.5rem}
 .sec{padding-block:clamp(3.4rem,9vw,6.5rem)}
 .sec-head{max-width:40em}
 .sec-head p{margin-block-start:1rem;font-size:var(--t-lead);line-height:1.8}
-.dark{background-color:var(--charcoal);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:96px 96px;color:var(--on-dark)}
+.dark{background-color:var(--charcoal);background-image:var(--sadu-tile);background-size:128px 128px;color:var(--on-dark)}
 .dark .sec-head p{color:var(--on-dark-soft)}
 
 /* features: sticky head + ruled rows */
@@ -183,7 +185,7 @@ section{scroll-margin-top:4.5rem}
 .ttab b{display:block;font-size:1.2rem;line-height:1.5}
 .ttab span{color:var(--ink-soft);font-size:var(--t-sm);line-height:1.7;display:block}
 .sw{width:52px;height:52px;border-radius:14px;flex:none;border:1px solid var(--line-light)}
-.sw-sadu{background-color:#211812;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:52px 52px}
+.sw-sadu{background-color:#211812;background-image:var(--sadu-tile);background-size:64px 64px;background-position:center}
 .sw-material{background:linear-gradient(140deg,#E7D8F5,#C9B8E8 55%,#A8C3E8)}
 .sw-glass{background:linear-gradient(140deg,#BFD9D2,#E8E2D2 55%,#D9B8A3)}
 .theme-note{margin-block-start:1.2rem;color:var(--ink-soft);font-weight:700;min-height:2em}
@@ -200,7 +202,7 @@ section{scroll-margin-top:4.5rem}
 .scr[data-theme="glass"]{--s-bg:#20302B;--s-card:rgba(242,236,225,.16);--s-ink:#F7F3EA;--s-soft:#DDE5DC;--s-acc:#FFFFFF;
   --s-line:rgba(255,255,255,.4);--s-radius:1.6rem;--s-bar-bg:rgba(255,255,255,.18);--s-btn:rgba(255,255,255,.88);--s-btn-ink:#1C2A24}
 .scr-bg{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-inout)}
-.scr[data-theme="sadu"] .scr-bg{opacity:1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:84px 84px}
+.scr[data-theme="sadu"] .scr-bg{opacity:1;background-image:var(--sadu-tile);background-size:128px 128px}
 .scr[data-theme="glass"] .scr-bg{opacity:1;background:
   radial-gradient(220px 220px at 85% 12%,#C85A17,transparent 70%),
   radial-gradient(260px 260px at 8% 78%,#2D6A4F,transparent 70%),
@@ -330,6 +332,62 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 .foot .sp{margin-inline-start:auto}
 @media(max-width:640px){.foot .sp{margin-inline-start:0}}
 
+
+/* ---- spacing/centering pass: one centred column until there is
+   real room for two (screenshots at ~980px were squeezed) ---- */
+.sec-head{margin-inline:auto;text-align:center}
+.sec-head p{margin-inline:auto}
+.split .sec-head{text-align:center}
+.privacy .big{margin-inline:auto;text-align:center}
+.perm h3,.perm>p{text-align:center;margin-inline:auto}
+.perm table{max-width:56rem;margin-inline:auto}
+.faq-list{margin-inline:auto}
+.theme-grid{max-width:58rem;margin-inline:auto}
+.theme-note{text-align:center}
+.ttab{justify-content:flex-start}
+.ttab .sw{order:1}
+.ttab>span:not(.sw){order:2;flex:1;min-width:0}
+.pro-list .coming{display:inline-block}
+.ring{width:96px;height:96px}
+.ring svg{width:96px;height:96px}
+.ring-wrap{gap:.9rem}
+.ring-side{min-width:0}
+.ring-side b{font-size:.98rem}
+.clean-line{flex-direction:column;gap:.15rem}
+.srow span{white-space:nowrap}
+.phone{width:min(300px,82vw)}
+.hero{padding-block:2.6rem 3.2rem}
+.rows,.mon-points{max-width:44rem;margin-inline:auto}
+.steps,.facts{max-width:64rem;margin-inline:auto}
+.road-list,.road-more{max-width:64rem;margin-inline:auto}
+.road-more{text-align:center}
+@media(max-width:1080px){
+  .nav-links a:not(.cta){display:none}
+  .split,.mon-grid,.theme-grid,.pro-grid{grid-template-columns:minmax(0,1fr)}
+  .split .sec-head{position:static}
+  .theme-grid{gap:2.2rem;max-width:34rem}
+  .theme-phone{order:-1}
+  .pro-grid{max-width:40rem;margin-inline:auto;text-align:center}
+  .pro .free-note{margin-inline:auto}
+  .pro-list{columns:1;text-align:start;max-width:36rem;margin-inline:auto}
+  .pro-fine{text-align:center}
+  .steps,.facts{grid-template-columns:minmax(0,1fr);max-width:36rem}
+  .road-item{grid-template-columns:minmax(0,1fr);gap:.8rem;max-width:40rem;margin-inline:auto;text-align:center}
+  .road-item .state{margin-inline:auto}
+  .road-tags{justify-content:center}
+  .perm table,.perm tbody,.perm tr,.perm th,.perm td{display:block}
+  .perm tr{border-block-start:1px solid var(--line-dark);padding-block:1.1rem;text-align:center}
+  .perm th,.perm td{border:0;padding:.15rem .4rem;text-align:center}
+  .perm td{max-width:38em;margin-inline:auto}
+}
+@media(max-width:560px){
+  .sec{padding-block:3.2rem}
+  .mini-bars .mb{grid-template-columns:5.4rem minmax(0,1fr) 4.8rem;gap:.55rem}
+  .dup-demo figure{min-width:0;flex:1 1 100%}
+  .hero-facts{gap:.4rem 1rem}
+  .ttab{padding:.9rem 1rem;gap:.9rem}
+}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -405,7 +463,7 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       </li>
       <li>
         <h3>تقرير قبل الحذف، ومهملات تسترجع منها</h3>
-        <p>قبل الحذف تشوف وش بيروح بالضبط وكم بيوفر، مع مصغرات لكل ملف. والمحدد يروح للمهملات أول، وتقدر تسترجع أي ملف. المساحة تفضى يوم تفرّغ المهملات، وبعدها تشوف أرقام قبل وبعد مقاسة من جوالك نفسه.</p>
+        <p>قبل الحذف تشوف وش بيروح وكم بيوفر، مع مصغرة لكل ملف. المحدد يروح للمهملات أول وتقدر تسترجعه. المساحة تفضى يوم تفرّغ المهملات، وبعدها تشوف قبل وبعد من جوالك نفسه.</p>
       </li>
       <li>
         <h3>تنظيف عميق بالروت<span class="tag">مجاني للكل</span></h3>
@@ -430,7 +488,7 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       <ul class="mon-points">
         <li><b>مراقبة حية تتحدث</b><span>الأرقام تتجدد وانت فاتح القائمة، مو لقطة ثابتة من وقت الفحص.</span></li>
         <li><b>نظام وخدمات وتطبيقاتك</b><span>مرتبة بأقسام واضحة، وكل تطبيق بأيقونته واسمه، وكم يستهلك من الذاكرة هو وخدماته.</span></li>
-        <li><b>شارات أمان واضحة</b><span>كل صف عليه شارة: آمن للإيقاف، انتبه قبل الإيقاف، أو لا توقفه. وزر «تفاصيل كاملة» يشرح وش هو التطبيق وليش. واللي لا توقفه ما له زر إيقاف أصلًا. الإيقاف الكامل يحتاج روت.</span></li>
+        <li><b>شارات أمان واضحة</b><span>كل صف عليه شارة: آمن للإيقاف، انتبه، أو لا توقفه. و«تفاصيل كاملة» تشرح وش هو وليش. اللي لا توقفه ما له زر إيقاف. الإيقاف الكامل يحتاج روت.</span></li>
         <li><b>الذاكرة بوضوح</b><span>كم الحر وكم المستخدم من ذاكرة جوالك، فوق القائمة على طول.</span></li>
       </ul>
       <div class="mon-panel" aria-label="نموذج لقائمة مراقبة الخلفية">
@@ -529,7 +587,7 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
                     <span class="pct num">38%</span>
                   </div>
                   <div class="ring-side">
-                    <b class="num">المتبقي 139 جيجابايت</b>
+                    <b class="num">المتبقي<br>139 جيجابايت</b>
                     <span class="num">من أصل 225 جيجابايت</span>
                   </div>
                 </div>
@@ -606,11 +664,11 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       <h2>مجاني، وبرو لمن يبغى أكثر</h2>
       <p class="price num">19<svg class="riyal" viewBox="0 0 1124.14 1256.39" fill="currentColor" role="img" aria-label="ريال سعودي"><path d="M699.62,1113.02h0c-20.06,44.48-33.32,92.75-38.4,143.37l424.51-90.24c20.06-44.47,33.31-92.75,38.4-143.37l-424.51,90.24Z"/><path d="M1085.73,895.8c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.33v-135.2l292.27-62.11c20.06-44.47,33.32-92.75,38.4-143.37l-330.68,70.27V66.13c-50.67,28.45-95.67,66.32-132.25,110.99v403.35l-132.25,28.11V0c-50.67,28.44-95.67,66.32-132.25,110.99v525.69l-295.91,62.88c-20.06,44.47-33.33,92.75-38.42,143.37l334.33-71.05v170.26l-358.3,76.14c-20.06,44.47-33.32,92.75-38.4,143.37l375.04-79.7c30.53-6.35,56.77-24.4,73.83-49.24l68.78-101.97v-.02c7.14-10.55,11.3-23.27,11.3-36.97v-149.98l132.25-28.11v270.4l424.53-90.28Z"/></svg></p>
       <p class="price-sub">مرة واحدة · للأبد · مفتاح تفعيل يشتغل بدون إنترنت</p>
-      <p class="free-note">الأساسيات مجانية وبدون إعلانات، والتنظيف العميق متاح للكل مو بس برو. برو يضيف مزايا زيادة، وما ينقص من الأساسيات شي.</p>
+      <p class="free-note">الأساسيات مجانية وبدون إعلانات، والتنظيف العميق للكل مو بس برو. برو يضيف، وما ينقص من الأساسيات شي.</p>
       <p class="pro-fine">الأسعار والمزايا النهائية تتحدد مع الإطلاق العام.</p>
     </div>
     <ul class="pro-list">
-      <li><b>قواعد تنظيف مجدولة لكل قسم<span class="coming">قادمة</span></b><span>مواعيد وقواعد مختلفة للواتساب والكاش والتنزيلات. الحالي مجدول عام واحد.</span></li>
+      <li><b>قواعد تنظيف مجدولة لكل قسم<span class="coming">قادمة</span></b><span>مواعيد وقواعد مختلفة لواتساب والكاش والتنزيلات. الحين الجدول واحد للكل.</span></li>
       <li><b>تنظيف آمن تلقائي بالخلفية</b><span>الآمن بس يروح للمهملات، والباقي ما ينلمس.</span></li>
       <li><b>كشف الملفات المتشابهة</b><span>قريبة الحجم والبصمة، مو بس المتطابقة تمامًا.</span></li>
       <li><b>تنظيف واتساب ذكي</b><span>مجموعات حسب النوع والشهر مع اقتراحات جاهزة.</span></li>
@@ -634,13 +692,13 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       <article class="road-item">
         <div><h3>ثيم وقوالب وسمات سدو مفتوحة المصدر</h3><span class="state">مفتوح المصدر</span></div>
         <div>
-          <p>الفكرة: هوية سدو اللي بنينا عليها نظّف ما تبقى عندنا بس. ننشرها مفتوحة المصدر، فيقدر أي مطوّر أو مصمم يستخدمها في تطبيقه أو موقعه، ويعدّل عليها بما يناسبه، ويشارك تحسيناته مع الكل.</p>
-          <p>كذا تصير الهوية السعودية جاهزة للاستخدام بدل ما كل واحد يبدأ من الصفر، وكل مشروع يضيف عليها يكبّرها.</p>
+          <p>هوية سدو اللي بنينا عليها نظّف ما تبقى عندنا بس. ننشرها مفتوحة المصدر، وأي مطوّر أو مصمم يقدر يستخدمها ويعدّل عليها ويشارك تحسيناته.</p>
+          <p>بدل ما كل واحد يبدأ من الصفر.</p>
           <ul class="road-tags"><li>الألوان</li><li>النقشات</li><li>الأزرار والبطاقات</li><li>قوالب جاهزة</li></ul>
         </div>
       </article>
     </div>
-    <p class="road-more">وراح يكون فيها مزايا أكثر.</p>
+    <p class="road-more"></p>
   </div>
 </section>
 
@@ -656,7 +714,7 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       <details><summary>يحتاج روت؟</summary>
         <p>لا. الفحص والتنظيف الأساسي ومراقبة الخلفية بدون روت. الروت اختياري للتنظيف العميق والإيقاف الكامل. وإذا عندك Magisk يطلب نظّف الصلاحية، وKernelSU يوجّهك للمانجر. أما Shizuku فيُكتشف ويُعرض حالته حاليًا، وربطه الكامل قادم.</p></details>
       <details><summary>وش تسوي مراقبة الخلفية؟</summary>
-        <p>تعرض لك مباشرة التطبيقات والخدمات اللي شغالة بالخلفية — نظام وخدمات وتطبيقاتك — وكم كل واحد يستهلك من الذاكرة، وكم الحر والمستخدم من ذاكرة جوالك. وتقدر توقف أي تطبيق من القائمة، والإيقاف الكامل يحتاج روت.</p></details>
+        <p>تعرض التطبيقات والخدمات الشغالة بالخلفية وكم تستهلك من الذاكرة، وكم الحر والمستخدم. تقدر توقف من القائمة، والإيقاف الكامل يحتاج روت.</p></details>
       <details><summary>ممكن يحذف شي مهم بالغلط؟</summary>
         <p>الآمن بس يتحدد تلقائيًا، والباقي «مراجعة» ما ينحذف إلا باختيارك. وقبل الحذف تشوف تقرير بالمصغرات، وبعده تقدر تسترجع من المهملات. ونسخ محادثات واتساب الاحتياطية ما تنعرض للحذف.</p></details>
     </div>
