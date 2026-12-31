@@ -15,9 +15,9 @@
 /* hallmark · genre: editorial heritage · macrostructure: split hero / ruled lists / alternating solid fields
    critique: P5 H4 E5 S5 R5 V4 · tokens below, no literal colour or font past this block (theme-mock vars excepted, declared as theme blocks) */
 :root{
-  --crimson:#9E2A2B; --charcoal:#1C1917; --ivory:#F2ECE1; --camel:#5C3A21;
+  --crimson:#8C2B2E; --charcoal:#1C1917; --ivory:#F2ECE1; --camel:#5C3A21;
   --burnt:#C85A17; --olive:#2D4739; --turmeric:#C68B2C; --turmeric-pale:#EBC078;
-  --paper:#F7F1E3; --ink:#241D16; --ink-soft:#5A4632;
+  --paper:#F3EAD8; --ink:#241D16; --ink-soft:#5A4632;
   --on-dark:#F2ECE1; --on-dark-soft:#D9C6A3; --on-crimson:#F7E9D8;
   --line-light:#D8C9AC; --line-dark:#453A2E;
   --font:"Almarai","IBM Plex Sans Arabic","Noto Sans Arabic","Segoe UI",Tahoma,system-ui,sans-serif;
@@ -44,81 +44,65 @@ button{font-family:inherit;cursor:pointer}
 h1,h2,h3{line-height:var(--lh-head);font-weight:800;overflow-wrap:break-word;min-width:0}
 h2{font-size:var(--t-h2);letter-spacing:-.01em}
 .lead{font-size:var(--t-lead);line-height:1.8}
-section{scroll-margin-top:6.5rem}
+section{scroll-margin-top:4.5rem}
 
-/* woven sadu strip: triangles in heritage colours, pure CSS */
-.sadu-strip{height:14px;flex:none;
-  background:
-    linear-gradient(45deg,transparent 33.333%,var(--crimson) 33.333%,var(--crimson) 66.667%,transparent 66.667%),
-    linear-gradient(-45deg,transparent 33.333%,var(--olive) 33.333%,var(--olive) 66.667%,transparent 66.667%);
-  background-size:28px 28px;background-position:0 -14px;background-color:var(--charcoal)}
-.sadu-strip.thin{height:8px;background-size:18px 18px;background-position:0 -9px}
+/* sadu tile: stepped-diamond medallion, same motif as the app */
+.sadu-tile{background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:96px 96px}
+/* woven strip: one SVG band, repeats cleanly at any width */
+.sadu-strip{height:14px;flex:none;background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='28' height='14' viewBox='0 0 28 14'%3E%3Crect width='28' height='14' fill='%231C1917'/%3E%3Cpath d='M0 14 7 3 14 14Z' fill='%238C2B2E'/%3E%3Cpath d='M14 14 21 3 28 14Z' fill='%232D4739'/%3E%3Cpath d='M7 14 10.5 8 14 14Z' fill='%23C68B2C'/%3E%3C/svg%3E") repeat-x left center/28px 14px}
+.sadu-strip.thin{height:10px;background-size:20px 10px}
 
-/* ---- liquid-glass nav: frosted fallback is the design; displacement is an enhancement ---- */
-.nav{position:fixed;inset-block-start:14px;inset-inline:0;z-index:50;padding-inline:14px}
+/* ---- nav: plain sticky bar, sits in the flow, never over the hero ---- */
+.nav{position:sticky;top:0;z-index:50;background:var(--charcoal);color:var(--on-dark);
+  border-block-end:2px solid var(--turmeric)}
 .nav-bar{max-width:var(--wrap);margin-inline:auto;display:flex;align-items:center;gap:.5rem;
-  padding:.45rem .6rem;border-radius:1.4rem;border:1px solid color-mix(in srgb,var(--ivory) 22%,transparent);
-  background:color-mix(in srgb,var(--charcoal) 72%,transparent);color:var(--on-dark);
-  backdrop-filter:blur(18px) saturate(1.4);-webkit-backdrop-filter:blur(18px) saturate(1.4);
-  box-shadow:0 18px 40px -18px color-mix(in srgb,var(--charcoal) 65%,transparent),
-             inset 0 1px 0 color-mix(in srgb,var(--ivory) 28%,transparent)}
-.nav.liquid .nav-bar{backdrop-filter:url(#liquid-glass) blur(6px) saturate(1.5);
-  background:color-mix(in srgb,var(--charcoal) 58%,transparent)}
+  padding:.35rem var(--pad)}
 .brand{display:flex;align-items:center;gap:.6rem;font-weight:800;font-size:1.3rem;text-decoration:none;
-  min-height:48px;padding-inline:.5rem;border-radius:1rem}
-.logo-mark{width:38px;height:38px;border-radius:10px;flex:none}
+  min-height:48px;border-radius:.6rem}
+.logo-mark{width:36px;height:36px;border-radius:9px;flex:none}
 .nav-links{display:flex;gap:.15rem;margin-inline-start:auto}
 .nav-links a{text-decoration:none;font-weight:700;font-size:var(--t-sm);color:var(--on-dark-soft);
-  min-height:48px;display:flex;align-items:center;padding-inline:.85rem;border-radius:1rem;
-  transition:color var(--dur-fast) var(--ease-out),background var(--dur-fast) var(--ease-out)}
-.nav-links a:hover{color:var(--on-dark);background:color-mix(in srgb,var(--ivory) 10%,transparent)}
-.nav-links a.cta{background:var(--turmeric);color:var(--charcoal)}
-.nav-links a.cta:hover{background:var(--burnt);color:var(--ivory)}
+  min-height:48px;display:flex;align-items:center;padding-inline:.85rem;border-radius:.6rem}
+.nav-links a:hover{color:var(--on-dark)}
+.nav-links a.cta{background:var(--turmeric);color:var(--charcoal);padding-inline:1.1rem}
 @media(max-width:760px){.nav-links a:not(.cta){display:none}}
 
-/* ---- hero ---- */
-.hero{background:var(--paper);padding-block:9.5rem 0;position:relative}
-.hero-grid{display:grid;grid-template-columns:minmax(0,1.05fr) minmax(0,.95fr);gap:clamp(2rem,5vw,4.5rem);align-items:center}
-.hero h1{font-size:var(--t-h1)}
-.hero h1 .keep{color:var(--crimson);box-shadow:inset 0 -.14em 0 color-mix(in srgb,var(--turmeric) 55%,transparent)}
-.hero .lead{color:var(--ink-soft);max-width:32em;margin-block-start:1.4rem}
-.hero-actions{display:flex;align-items:center;gap:1.4rem;flex-wrap:wrap;margin-block-start:2.2rem}
-.btn{display:inline-flex;align-items:center;min-height:56px;padding-inline:1.9rem;border-radius:1rem;
-  background:var(--crimson);color:var(--ivory);font-weight:800;font-size:1.05rem;text-decoration:none;border:2px solid var(--crimson);
-  transition:transform var(--dur-fast) var(--ease-out),background var(--dur-fast) var(--ease-out)}
-.btn:hover{background:var(--camel);border-color:var(--camel)}
+/* ---- hero: one column, his screenshot first in an Android frame ---- */
+.hero{background-color:#211812;color:var(--on-dark);padding-block:2.2rem 3rem;text-align:center}
+.hero-grid{display:grid;grid-template-columns:minmax(0,1fr);gap:1.8rem;justify-items:center;
+  max-width:44rem;margin-inline:auto}
+.hero-shot-wrap{order:-1}
+.hero h1{font-size:clamp(2.5rem,11vw,3.6rem)}
+.hero h1 .keep{color:var(--turmeric-pale);box-shadow:inset 0 -.13em 0 var(--crimson)}
+.hero .lead{color:var(--on-dark-soft);max-width:30em;margin:1rem auto 0}
+.hero-actions{display:flex;align-items:center;justify-content:center;gap:1.2rem;flex-wrap:wrap;margin-block-start:1.6rem}
+.btn{display:inline-flex;align-items:center;min-height:54px;padding-inline:1.8rem;border-radius:.9rem;
+  background:var(--turmeric);color:var(--charcoal);font-weight:800;font-size:1.05rem;text-decoration:none;
+  border:2px solid var(--turmeric)}
 .btn:active{transform:scale(.97)}
-.text-link{font-weight:800;color:var(--crimson);text-underline-offset:5px;min-height:48px;display:inline-flex;align-items:center}
-.hero-facts{display:flex;flex-wrap:wrap;gap:.4rem 1.8rem;margin-block-start:2.6rem;padding-block-start:1.2rem;
-  border-block-start:2px solid var(--ink);font-weight:700;font-size:var(--t-sm);list-style:none}
-.hero-facts li::before{content:"";display:inline-block;width:9px;height:9px;margin-inline-end:.55rem;
-  background:var(--olive);transform:rotate(45deg)}
-.hero-shot-wrap{position:relative;justify-self:center;padding-block-end:3.2rem}
-.hero-shot-wrap::before{content:"";position:absolute;inset:8% -12% 0 18%;background:var(--crimson);border-radius:1.6rem}
-.hero-shot-wrap::after{content:"";position:absolute;inset:auto -12% 3.2rem 18%;height:14px;
-  background:repeating-linear-gradient(90deg,var(--turmeric) 0 18px,var(--charcoal) 18px 36px,var(--olive) 36px 54px)}
-.phone{position:relative;width:min(300px,84vw);background:var(--charcoal);border-radius:var(--r-phone);
-  padding:11px;box-shadow:0 42px 70px -34px color-mix(in srgb,var(--charcoal) 80%,transparent)}
-.phone::before,.phone::after{content:"";position:absolute;inset-inline-end:-3px;width:3px;border-radius:3px;background:var(--camel)}
-.phone::before{top:118px;height:54px}
-.phone::after{top:184px;height:88px}
-.phone img{display:block;width:100%;height:auto;border-radius:calc(var(--r-phone) - 11px)}
-@media(max-width:900px){
-  .hero{padding-block-start:8rem}
-  .hero-grid{grid-template-columns:minmax(0,1fr)}
-  .hero-shot-wrap{margin-block-start:.5rem}
-}
+.text-link{font-weight:800;color:var(--turmeric-pale);text-underline-offset:5px;min-height:48px;display:inline-flex;align-items:center}
+.hero-facts{display:flex;flex-wrap:wrap;justify-content:center;gap:.4rem 1.6rem;margin-block-start:1.8rem;
+  padding-block-start:1.1rem;border-block-start:1px solid var(--line-dark);font-weight:700;font-size:var(--t-sm);list-style:none}
+.hero-facts li::before{content:"";display:inline-block;width:8px;height:8px;margin-inline-end:.5rem;
+  background:var(--turmeric);transform:rotate(45deg)}
+.phone{position:relative;width:min(272px,78vw);margin-inline:auto;background:#100D0A;
+  border:1px solid var(--line-dark);border-radius:2.2rem;padding:10px;
+  box-shadow:0 30px 50px -28px rgba(0,0,0,.75)}
+.phone::before,.phone::after{content:"";position:absolute;inset-inline-end:-2px;width:3px;border-radius:3px;background:var(--camel)}
+.phone::before{top:104px;height:48px}
+.phone::after{top:162px;height:78px}
+.phone img{display:block;width:100%;height:auto;border-radius:calc(2.2rem - 10px)}
 
 /* ---- section scaffolding: varied rhythm, no repeated card grid ---- */
-.sec{padding-block:clamp(4.5rem,9vw,7.5rem)}
+.sec{padding-block:clamp(3.4rem,9vw,6.5rem)}
 .sec-head{max-width:40em}
 .sec-head p{margin-block-start:1rem;font-size:var(--t-lead);line-height:1.8}
-.dark{background:var(--charcoal);color:var(--on-dark)}
+.dark{background-color:var(--charcoal);background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:96px 96px;color:var(--on-dark)}
 .dark .sec-head p{color:var(--on-dark-soft)}
 
 /* features: sticky head + ruled rows */
 .split{display:grid;grid-template-columns:minmax(0,.85fr) minmax(0,1.15fr);gap:clamp(2rem,6vw,5.5rem);align-items:start}
-.split .sec-head{position:sticky;top:7.5rem}
+.split .sec-head{position:sticky;top:5rem}
 @media(max-width:900px){.split{grid-template-columns:minmax(0,1fr)}.split .sec-head{position:static}}
 .rows{list-style:none}
 .rows>li{padding-block:1.7rem;border-block-start:1px solid var(--line-dark)}
@@ -128,7 +112,7 @@ section{scroll-margin-top:6.5rem}
 .rows .tag{display:inline-block;margin-inline-start:.6rem;padding:.05rem .7rem;border-radius:99px;
   border:1px solid var(--turmeric);color:var(--turmeric);font-size:.82rem;font-weight:800;vertical-align:middle}
 .mini-bars{margin-block-start:1.1rem;display:grid;gap:.55rem;max-width:30rem}
-.mini-bars .mb{display:grid;grid-template-columns:7.5rem minmax(0,1fr) 6.5rem;gap:.8rem;align-items:center;font-size:var(--t-sm)}
+.mini-bars .mb{display:grid;grid-template-columns:6.2rem minmax(0,1fr) 5.6rem;gap:.8rem;align-items:center;font-size:var(--t-sm)}
 .mini-bars .track{height:10px;background:color-mix(in srgb,var(--ivory) 12%,transparent);border-radius:99px;overflow:hidden}
 .mini-bars .fill{display:block;height:100%;border-radius:99px}
 .fill-a{background:var(--turmeric);width:100%}.fill-b{background:var(--burnt);width:64%}.fill-c{background:var(--olive);width:16%}
@@ -140,7 +124,7 @@ section{scroll-margin-top:6.5rem}
 .dup-demo .verdict{font-size:var(--t-sm);color:var(--on-dark-soft);line-height:1.75}
 
 /* monitor */
-.monitor{background:var(--olive);color:var(--on-dark)}
+.monitor{background:#24382C;color:var(--on-dark)}
 .monitor .sec-head p{color:color-mix(in srgb,var(--ivory) 82%,var(--olive))}
 .mon-grid{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,1.05fr);gap:clamp(2rem,6vw,5rem);align-items:start;margin-block-start:3rem}
 @media(max-width:900px){.mon-grid{grid-template-columns:minmax(0,1fr)}}
@@ -149,7 +133,7 @@ section{scroll-margin-top:6.5rem}
 .mon-points li:last-child{border-block-end:1px solid color-mix(in srgb,var(--ivory) 24%,transparent)}
 .mon-points b{display:block;font-size:1.15rem}
 .mon-points span{color:color-mix(in srgb,var(--ivory) 82%,var(--olive))}
-.mon-panel{background:var(--charcoal);border-radius:1.6rem;padding:1.5rem;color:var(--on-dark)}
+.mon-panel{background:var(--charcoal);border-radius:1.3rem;padding:clamp(1rem,4vw,1.5rem);color:var(--on-dark)}
 .mon-panel h3{font-size:1.2rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
 .live-tag{font-size:.82rem;font-weight:800;color:var(--turmeric);border:1px solid var(--turmeric);
   border-radius:99px;padding:.05rem .7rem;white-space:nowrap}
@@ -199,17 +183,16 @@ section{scroll-margin-top:6.5rem}
 .ttab b{display:block;font-size:1.2rem;line-height:1.5}
 .ttab span{color:var(--ink-soft);font-size:var(--t-sm);line-height:1.7;display:block}
 .sw{width:52px;height:52px;border-radius:14px;flex:none;border:1px solid var(--line-light)}
-.sw-sadu{background:
-  repeating-linear-gradient(45deg,var(--crimson) 0 6px,var(--charcoal) 6px 12px,var(--turmeric) 12px 15px,var(--charcoal) 15px 21px)}
+.sw-sadu{background-color:#211812;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:52px 52px}
 .sw-material{background:linear-gradient(140deg,#E7D8F5,#C9B8E8 55%,#A8C3E8)}
 .sw-glass{background:linear-gradient(140deg,#BFD9D2,#E8E2D2 55%,#D9B8A3)}
 .theme-note{margin-block-start:1.2rem;color:var(--ink-soft);font-weight:700;min-height:2em}
 .theme-phone{justify-self:center}
 
 /* theme mock screens: three declared theme blocks */
-.scr{--s-bg:#1C1917;--s-card:#3A2A1B;--s-ink:#F2ECE1;--s-soft:#D9C6A3;--s-acc:#C68B2C;
+.scr{--s-bg:#211812;--s-card:#3A2A1B;--s-ink:#F2ECE1;--s-soft:#D9C6A3;--s-acc:#C68B2C;
   --s-line:#5C4526;--s-radius:1.3rem;--s-bar-bg:#2A1E12;--s-btn:#C68B2C;--s-btn-ink:#241708;
-  position:relative;height:600px;border-radius:calc(var(--r-phone) - 11px);overflow:hidden;
+  position:relative;height:min(560px,150vw);border-radius:calc(var(--r-phone) - 11px);overflow:hidden;
   background:var(--s-bg);color:var(--s-ink);display:flex;flex-direction:column;
   transition:background var(--dur-slow) var(--ease-inout),color var(--dur-slow) var(--ease-inout)}
 .scr[data-theme="material"]{--s-bg:#F3EDF7;--s-card:#E7DFF2;--s-ink:#2A2138;--s-soft:#5D5170;--s-acc:#7A5CA8;
@@ -217,9 +200,7 @@ section{scroll-margin-top:6.5rem}
 .scr[data-theme="glass"]{--s-bg:#20302B;--s-card:rgba(242,236,225,.16);--s-ink:#F7F3EA;--s-soft:#DDE5DC;--s-acc:#FFFFFF;
   --s-line:rgba(255,255,255,.4);--s-radius:1.6rem;--s-bar-bg:rgba(255,255,255,.18);--s-btn:rgba(255,255,255,.88);--s-btn-ink:#1C2A24}
 .scr-bg{position:absolute;inset:0;opacity:0;transition:opacity var(--dur-slow) var(--ease-inout)}
-.scr[data-theme="sadu"] .scr-bg{opacity:1;background:
-  repeating-linear-gradient(45deg,transparent 0 26px,color-mix(in srgb,var(--turmeric) 9%,transparent) 26px 28px),
-  repeating-linear-gradient(-45deg,transparent 0 26px,color-mix(in srgb,var(--crimson) 14%,transparent) 26px 28px)}
+.scr[data-theme="sadu"] .scr-bg{opacity:1;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='96' height='96' viewBox='0 0 96 96'%3E%3Cg fill='none' stroke='%23C68B2C' stroke-opacity='.18' stroke-width='2'%3E%3Cpath d='M48 8 58 18 68 18 68 28 78 28 78 38 88 48 78 58 78 68 68 68 68 78 58 78 48 88 38 78 28 78 28 68 18 68 18 58 8 48 18 38 18 28 28 28 28 18 38 18Z'/%3E%3C/g%3E%3Cg fill='none' stroke='%238C2B2E' stroke-opacity='.35' stroke-width='2'%3E%3Cpath d='M48 30 66 48 48 66 30 48Z'/%3E%3C/g%3E%3Cpath d='M48 42 54 48 48 54 42 48Z' fill='%23C68B2C' fill-opacity='.35'/%3E%3C/svg%3E");background-size:84px 84px}
 .scr[data-theme="glass"] .scr-bg{opacity:1;background:
   radial-gradient(220px 220px at 85% 12%,#C85A17,transparent 70%),
   radial-gradient(260px 260px at 8% 78%,#2D6A4F,transparent 70%),
@@ -353,24 +334,9 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
 }
-@media(prefers-reduced-transparency:reduce){
-  .nav-bar,.nav.liquid .nav-bar{background:var(--charcoal);
-    backdrop-filter:none;-webkit-backdrop-filter:none}
-}
 </style>
 </head>
 <body id="top">
-
-<!-- liquid-glass nav refraction: SDF displacement map generated in the script below
-     (Chromium enhancement; frosted fallback elsewhere) -->
-<svg width="0" height="0" style="position:absolute" aria-hidden="true" focusable="false">
-  <defs>
-    <filter id="liquid-glass" x="-5%" y="-5%" width="110%" height="110%" color-interpolation-filters="sRGB">
-      <feImage id="liquid-glass-map" x="0" y="0" preserveAspectRatio="none" result="sdf-map"/>
-      <feDisplacementMap id="liquid-glass-disp" in="SourceGraphic" in2="sdf-map" scale="32" xChannelSelector="R" yChannelSelector="G"/>
-    </filter>
-  </defs>
-</svg>
 
 <header class="nav" id="siteNav">
   <div class="nav-bar">
@@ -389,7 +355,7 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 
 <main>
 <!-- hero -->
-<section class="hero">
+<section class="hero sadu-tile">
   <div class="wrap hero-grid">
     <div>
       <h1>نظّف جوالك<br>وانت <span class="keep">مطمئن</span></h1>
@@ -719,92 +685,6 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 (function(){
   "use strict";
   var reduced = window.matchMedia("(prefers-reduced-motion: reduce)").matches;
-
-  /* liquid glass: only where backdrop-filter accepts an SVG filter reference (Chromium),
-     and not for visitors who prefer reduced motion or transparency. Everywhere else the
-     frosted fallback above is already the finished look.
-     The displacement map is the rounded-rect SDF of the nav bar itself: neutral (128,128)
-     across the middle, bending only in a rim band along the edge, pushed along the
-     negative SDF gradient (inward) with a smoothstep falloff. No noise, so the surface
-     stays put and only the rim refracts. */
-  var nav = document.getElementById("siteNav");
-  var reducedTransparency = window.matchMedia("(prefers-reduced-transparency: reduce)").matches;
-  if (nav && !reduced && !reducedTransparency &&
-      window.CSS && CSS.supports("backdrop-filter", 'url("#liquid-glass")')) {
-    var navBar = nav.querySelector(".nav-bar");
-    var mapImage = document.getElementById("liquid-glass-map");
-    var dispMap = document.getElementById("liquid-glass-disp");
-    var lastW = 0, lastH = 0, resizeTimer = null;
-
-    function roundedRectSdf(x, y, hw, hh, r) {
-      var qx = Math.abs(x) - (hw - r);
-      var qy = Math.abs(y) - (hh - r);
-      var ax = Math.max(qx, 0), ay = Math.max(qy, 0);
-      return Math.sqrt(ax * ax + ay * ay) + Math.min(Math.max(qx, qy), 0) - r;
-    }
-
-    function buildMap() {
-      if (!navBar || !mapImage || !dispMap) return false;
-      var rect = navBar.getBoundingClientRect();
-      var w = Math.round(rect.width), h = Math.round(rect.height);
-      if (w < 8 || h < 8) return false;
-      if (w === lastW && h === lastH && nav.classList.contains("liquid")) return true;
-      var radius = parseFloat(window.getComputedStyle(navBar).borderTopLeftRadius) || 0;
-      radius = Math.min(radius, w / 2, h / 2);
-      var rim = Math.max(14, 0.34 * Math.min(w, h));
-      var scale = 32;    /* feDisplacementMap scale; encoding below matches it */
-      var maxPush = 13;  /* px at the very edge, tapering to 0 at rim depth */
-      var canvas = document.createElement("canvas");
-      canvas.width = w;
-      canvas.height = h;
-      var ctx = canvas.getContext("2d");
-      if (!ctx) return false;
-      var img = ctx.createImageData(w, h);
-      var data = img.data;
-      var hw = w / 2, hh = h / 2;
-      for (var py = 0; py < h; py++) {
-        for (var px = 0; px < w; px++) {
-          var x = px + 0.5 - hw, y = py + 0.5 - hh;
-          var d = roundedRectSdf(x, y, hw, hh, radius);
-          var dx = 0, dy = 0;
-          if (d < 0 && d > -rim) {
-            var t = 1 + d / rim;                 /* 1 at the edge, 0 at the inner rim */
-            var falloff = t * t * (3 - 2 * t);   /* smoothstep */
-            var gx = roundedRectSdf(x + 1, y, hw, hh, radius) -
-                     roundedRectSdf(x - 1, y, hw, hh, radius);
-            var gy = roundedRectSdf(x, y + 1, hw, hh, radius) -
-                     roundedRectSdf(x, y - 1, hw, hh, radius);
-            var len = Math.sqrt(gx * gx + gy * gy) || 1;
-            dx = -gx / len * maxPush * falloff;
-            dy = -gy / len * maxPush * falloff;
-          }
-          var i = (py * w + px) * 4;
-          data[i]     = Math.round(127.5 + 255 * dx / scale);
-          data[i + 1] = Math.round(127.5 + 255 * dy / scale);
-          data[i + 2] = 128;
-          data[i + 3] = 255;
-        }
-      }
-      ctx.putImageData(img, 0, 0);
-      mapImage.setAttribute("href", canvas.toDataURL("image/png"));
-      mapImage.setAttribute("width", w);
-      mapImage.setAttribute("height", h);
-      dispMap.setAttribute("scale", scale);
-      lastW = w;
-      lastH = h;
-      return true;
-    }
-
-    if (buildMap()) {
-      nav.classList.add("liquid");
-      var scheduleRebuild = function() {
-        window.clearTimeout(resizeTimer);
-        resizeTimer = window.setTimeout(buildMap, 120);
-      };
-      window.addEventListener("resize", scheduleRebuild);
-      if (window.ResizeObserver) new ResizeObserver(scheduleRebuild).observe(navBar);
-    }
-  }
 
   /* monitor demo: numbers move only when the visitor actually stops something */
   var appsTotalEl = document.getElementById("appsTotal");
