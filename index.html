@@ -505,6 +505,15 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 @media(max-width:1080px){.theme-phone{order:0}.theme-grid{gap:1.4rem}}
 @media(max-width:560px){.hero{padding-block-start:1.8rem}.hero h1{font-size:2.45rem}.nav-bar{padding-inline:1rem}}
 
+
+/* credibility pass: theme previews use the app's exact palettes */
+.scr{--s-bg:#1C1917;--s-card:#26201C;--s-ink:#F2ECE1;--s-soft:#B8A58C;--s-acc:#C68B2C;--s-line:#5C3A21;--s-bar-bg:#110E0D;--s-btn:#C68B2C;--s-btn-ink:#241708;--seg-clean:#C68B2C;--seg-used:#684C20;--seg-free:#403F3D}
+.scr[data-theme="material"]{--s-bg:#FEF7FF;--s-card:#F7F2FA;--s-ink:#1D1B20;--s-soft:#49454F;--s-acc:#6750A4;--s-line:#CAC4D0;--s-bar-bg:#ECE6F0;--s-btn:#6750A4;--s-btn-ink:#FFFFFF;--seg-clean:#6750A4;--seg-used:#A793C4;--seg-free:#E6E0E9}
+.scr[data-theme="glass"]{--s-bg:#0D1B1E;--s-card:rgba(255,255,255,.18);--s-ink:#F4FBFA;--s-soft:#C7DDDA;--s-acc:#6FE3CF;--s-line:rgba(255,255,255,.35);--s-bar-bg:rgba(255,255,255,.18);--s-btn:#6FE3CF;--s-btn-ink:#052620;--seg-clean:#6FE3CF;--seg-used:#39756E;--seg-free:#334143}
+.scr[data-theme="sadu"] .floatbar{background:#110E0D;border-block-start:11px solid transparent;border-image:repeating-linear-gradient(to left,#9E2A2B 0 14px,#C68B2C 14px 20px,#2D4739 20px 34px,#F2ECE1 34px 38px) 11}
+.scr[data-theme="material"] .floatbar{border-radius:0}
+.scr[data-theme="glass"] .srow::before{background:#6FE3CF}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -701,10 +710,10 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
                 <div class="seg" aria-hidden="true"><i class="seg-clean" style="width:6.3%"></i><i class="seg-used" style="width:32%"></i><i class="seg-free" style="width:61.7%"></i></div>
               </div>
               <div class="scard">
+                <div class="srow"><b>مراقبة التطبيقات بالخلفية</b><span>مباشرة</span></div>
+                <div class="srow"><b>أكبر الملفات</b><span class="num">3.3 جيجابايت</span></div>
                 <div class="srow"><b>وسائط واتساب</b><span class="num">10.2 جيجابايت</span></div>
-                <div class="srow"><b>ملفات كبيرة</b><span class="num">2.9 جيجابايت</span></div>
-                <div class="srow"><b>ملفات تثبيت <bdi>APK</bdi></b><span class="num">588 ميجابايت</span></div>
-                <div class="srow"><b>مجلد التنزيلات</b><span class="num">349 ميجابايت</span></div>
+                <div class="srow"><b>سلة المهملات</b><span>فارغة</span></div>
               </div>
               <div class="scard clean-line"><b class="num">قابلة للتنظيف: 14.2 جيجابايت</b><span>حددنا لك الآمن بس، والباقي تراجعه بنفسك</span></div>
               <p class="scan-btn" aria-hidden="true">عرض نتائج آخر فحص</p>
@@ -917,8 +926,8 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
   /* theme switcher */
   var themes = {
     sadu:     { name: "سدو",          arc: "#C68B2C", note: "شريط منسوج وفهرس سطور، وحزام سدو ملتصق تحت." },
-    material: { name: "ألوان جوالك",  arc: "#7A5CA8", note: "ألوان خلفيتك، زوايا غير متناظرة وشريط تنقل ملتصق." },
-    glass:    { name: "الزجاج السائل", arc: "#FFFFFF", note: "زجاج شفاف بلمعة وانكسار، وكبسولة عائمة فوق المحتوى." }
+    material: { name: "ألوان جوالك",  arc: "#6750A4", note: "ألوان خلفيتك، زوايا غير متناظرة وشريط تنقل ملتصق." },
+    glass:    { name: "الزجاج السائل", arc: "#6FE3CF", note: "زجاج شفاف بلمعة وانكسار، وكبسولة عائمة فوق المحتوى." }
   };
   var scr = document.getElementById("themeScr");
   var tName = document.getElementById("themeName");
