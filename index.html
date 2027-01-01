@@ -135,7 +135,7 @@ section{scroll-margin-top:4.5rem}
 .mon-points li:last-child{border-block-end:1px solid color-mix(in srgb,var(--ivory) 24%,transparent)}
 .mon-points b{display:block;font-size:1.15rem}
 .mon-points span{color:color-mix(in srgb,var(--ivory) 82%,var(--olive))}
-.mon-panel{background:var(--charcoal);border-radius:1.3rem;padding:clamp(1rem,4vw,1.5rem);color:var(--on-dark)}
+.mon-panel{background:var(--charcoal);border-radius:var(--r-card);padding:clamp(1rem,4vw,1.5rem);color:var(--on-dark)}
 .mon-panel h3{font-size:1.2rem;display:flex;justify-content:space-between;align-items:baseline;gap:1rem}
 .live-tag{font-size:.82rem;font-weight:800;color:var(--turmeric);border:1px solid var(--turmeric);
   border-radius:99px;padding:.05rem .7rem;white-space:nowrap}
@@ -186,8 +186,8 @@ section{scroll-margin-top:4.5rem}
 .ttab span{color:var(--ink-soft);font-size:var(--t-sm);line-height:1.7;display:block}
 .sw{width:52px;height:52px;border-radius:14px;flex:none;border:1px solid var(--line-light)}
 .sw-sadu{background-color:#211812;background-image:var(--sadu-tile);background-size:64px 64px;background-position:center}
-.sw-material{background:linear-gradient(140deg,#E7D8F5,#C9B8E8 55%,#A8C3E8)}
-.sw-glass{background:linear-gradient(140deg,#BFD9D2,#E8E2D2 55%,#D9B8A3)}
+.sw-material{background:#C9B8E8}
+.sw-glass{background:#BFD9D2}
 .theme-note{margin-block-start:1.2rem;color:var(--ink-soft);font-weight:700;min-height:2em}
 .theme-phone{justify-self:center}
 
@@ -217,12 +217,6 @@ section{scroll-margin-top:4.5rem}
   transition:background var(--dur-slow) var(--ease-inout),border-color var(--dur-slow) var(--ease-inout),border-radius var(--dur-slow) var(--ease-inout)}
 .scr[data-theme="glass"] .scard{backdrop-filter:blur(14px) saturate(1.4);-webkit-backdrop-filter:blur(14px) saturate(1.4);
   box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
-.ring-wrap{display:flex;align-items:center;gap:1.1rem}
-.ring{position:relative;width:118px;height:118px;flex:none}
-.ring svg{transform:rotate(-90deg)}
-.ring .pct{position:absolute;inset:0;display:grid;place-items:center;font-size:1.5rem;font-weight:800}
-.ring-side b{display:block;line-height:1.6}
-.ring-side span{color:var(--s-soft);font-size:.85rem;line-height:1.7;display:block}
 .seg{display:flex;gap:3px;height:9px;border-radius:99px;overflow:hidden;margin-block-start:.9rem;background:color-mix(in srgb,var(--s-ink) 14%,transparent)}
 .seg i{display:block;height:100%}
 .seg .g1{background:#C68B2C;width:46%}.seg .g2{background:#9E2A2B;width:24%}.seg .g3{background:#5B8A72;width:18%}.seg .g4{background:#C9B48D;width:12%}
@@ -348,11 +342,6 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 .ttab .sw{order:1}
 .ttab>span:not(.sw){order:2;flex:1;min-width:0}
 .pro-list .coming{display:inline-block}
-.ring{width:96px;height:96px}
-.ring svg{width:96px;height:96px}
-.ring-wrap{gap:.9rem}
-.ring-side{min-width:0}
-.ring-side b{font-size:.98rem}
 .clean-line{flex-direction:column;gap:.15rem}
 .srow span{white-space:nowrap}
 .phone{width:min(300px,82vw)}
@@ -712,7 +701,7 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
               <div class="scard">
                 <div class="srow"><b>مراقبة التطبيقات بالخلفية</b><span>مباشرة</span></div>
                 <div class="srow"><b>أكبر الملفات</b><span class="num">3.3 جيجابايت</span></div>
-                <div class="srow"><b>وسائط واتساب</b><span class="num">10.2 جيجابايت</span></div>
+                <div class="srow"><b>وسائط واتساب</b><span class="num">10.6 جيجابايت</span></div>
                 <div class="srow"><b>سلة المهملات</b><span>فارغة</span></div>
               </div>
               <div class="scard clean-line"><b class="num">قابلة للتنظيف: 14.2 جيجابايت</b><span>حددنا لك الآمن بس، والباقي تراجعه بنفسك</span></div>
