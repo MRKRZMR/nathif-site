@@ -5,7 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
 <meta name="color-scheme" content="light dark">
 <title>نظّف — نظّف جوالك وانت مطمئن</title>
-<meta name="description" content="نظّف: تطبيق أندرويد بهوية سدو يفحص جوالك ويرتب لك وش ماخذ المساحة، ويراقب تطبيقات الخلفية واستهلاكها مباشرة. بدون إعلانات وبدون تتبع. الاتصال الوحيد اختياري لفحص التحديثات ومقفل افتراضيًا.">
+<meta name="description" content="نظّف: تطبيق أندرويد بهوية سدو يفحص جوالك ويرتب لك وش ماخذ المساحة، ويراقب تطبيقات الخلفية واستهلاكها مباشرة. بدون إعلانات وبدون تتبع.">
 <meta name="theme-color" content="#1C1917">
 <meta property="og:type" content="website">
 <meta property="og:title" content="نظّف — نظّف جوالك وانت مطمئن">
@@ -249,23 +249,6 @@ section{scroll-margin-top:4.5rem}
 .steps h3{font-size:var(--t-h3);margin-block:.3rem .5rem}
 .steps p{color:var(--ink-soft)}
 
-/* privacy + permissions */
-.privacy .big{font-size:clamp(2.2rem,5.4vw,3.8rem);font-weight:800;line-height:1.45;max-width:16em}
-.privacy .big em{font-style:normal;color:var(--turmeric)}
-.facts{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(1.6rem,4vw,3.5rem);margin-block-start:3.2rem;list-style:none}
-@media(max-width:820px){.facts{grid-template-columns:minmax(0,1fr)}}
-.facts li{border-block-start:1px solid var(--line-dark);padding-block-start:1.2rem}
-.facts b{display:block;font-size:1.18rem;margin-block-end:.4rem}
-.facts span{color:var(--on-dark-soft)}
-.perm{margin-block-start:4rem}
-.perm h3{font-size:var(--t-h3)}
-.perm>p{color:var(--on-dark-soft);margin-block:.5rem 1.4rem;max-width:38em}
-.perm table{width:100%;border-collapse:collapse}
-.perm th,.perm td{text-align:start;padding:1rem .8rem;border-block-start:1px solid var(--line-dark);vertical-align:top}
-.perm th{font-size:1.1rem;white-space:nowrap}
-.perm td{color:var(--on-dark-soft)}
-.perm td b{color:var(--on-dark)}
-@media(max-width:640px){.perm th{white-space:normal}.perm th,.perm td{padding-inline:.4rem}}
 
 /* pro */
 .pro{background:var(--paper)}
@@ -280,8 +263,6 @@ section{scroll-margin-top:4.5rem}
 .pro-list li{break-inside:avoid;padding-block:1.05rem;border-block-start:1px solid var(--line-light)}
 .pro-list b{display:block;font-size:1.08rem;line-height:1.6}
 .pro-list span{color:var(--ink-soft);font-size:var(--t-sm);display:block}
-.coming{display:inline-block;margin-inline-start:.55rem;padding:.02rem .65rem;border-radius:99px;
-  background:var(--camel);color:var(--ivory);font-size:.78rem;font-weight:800;vertical-align:middle}
 .pro-fine{color:var(--ink-soft);font-size:var(--t-sm);margin-block-start:1.4rem}
 
 /* roadmap */
@@ -331,22 +312,18 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 .sec-head{margin-inline:auto;text-align:center}
 .sec-head p{margin-inline:auto}
 .split .sec-head{text-align:center}
-.privacy .big{margin-inline:auto;text-align:center}
-.perm h3,.perm>p{text-align:center;margin-inline:auto}
-.perm table{max-width:56rem;margin-inline:auto}
 .faq-list{margin-inline:auto}
 .theme-grid{max-width:58rem;margin-inline:auto}
 .theme-note{text-align:center}
 .ttab{justify-content:flex-start}
 .ttab .sw{order:1}
 .ttab>span:not(.sw){order:2;flex:1;min-width:0}
-.pro-list .coming{display:inline-block}
 .clean-line{flex-direction:column;gap:.15rem}
 .srow span{white-space:nowrap}
 .phone{width:min(300px,82vw)}
 .hero{padding-block:2.6rem 3.2rem}
 .rows,.mon-points{max-width:44rem;margin-inline:auto}
-.steps,.facts{max-width:64rem;margin-inline:auto}
+.steps{max-width:64rem;margin-inline:auto}
 .road-list,.road-more{max-width:64rem;margin-inline:auto}
 .road-more{text-align:center}
 @media(max-width:1080px){
@@ -359,14 +336,10 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
   .pro .free-note{margin-inline:auto}
   .pro-list{columns:1;text-align:start;max-width:36rem;margin-inline:auto}
   .pro-fine{text-align:center}
-  .steps,.facts{grid-template-columns:minmax(0,1fr);max-width:36rem}
+  .steps{grid-template-columns:minmax(0,1fr);max-width:36rem}
   .road-item{grid-template-columns:minmax(0,1fr);gap:.8rem;max-width:40rem;margin-inline:auto;text-align:center}
   .road-item .state{margin-inline:auto}
   .road-tags{justify-content:center}
-  .perm table,.perm tbody,.perm tr,.perm th,.perm td{display:block}
-  .perm tr{border-block-start:1px solid var(--line-dark);padding-block:1.1rem;text-align:center}
-  .perm th,.perm td{border:0;padding:.15rem .4rem;text-align:center}
-  .perm td{max-width:38em;margin-inline:auto}
 }
 @media(max-width:560px){
   .sec{padding-block:3.2rem}
@@ -379,23 +352,6 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 
 /* ---- v0.55: site matches the app — woven band, index rows, belt ---- */
 .btn{border-radius:0;clip-path:polygon(0 0,calc(100% - 18px) 0,100% 18px,100% 100%,18px 100%,0 calc(100% - 18px))}
-.woven-band{position:relative;display:flex;height:34px;margin-block:.9rem .6rem;overflow:hidden}
-.woven-band i{display:block;height:100%}
-.woven-band::after{content:"";position:absolute;inset:0;
-  background:repeating-linear-gradient(to left,transparent 0 8px,rgba(28,25,23,.35) 8px 9.5px)}
-.wb-wa{background:#5B8A72}.wb-large{background:var(--burnt)}
-.wb-apk{background:#8A9A5B}.wb-dl{background:var(--turmeric)}
-.wb-rest{background:var(--camel)}.wb-free{background:#453A2E}
-.index-rows{list-style:none}
-.index-rows li{display:flex;align-items:center;gap:.9rem;padding-block:.85rem;
-  border-block-start:1px solid var(--line-dark)}
-.index-rows li:last-child{border-block-end:1px solid var(--line-dark)}
-.index-rows .tick{width:4px;height:34px;flex:none}
-.index-rows b{flex:1;min-width:0}
-.index-rows .val{font-weight:800;white-space:nowrap}
-.tick-wa{background:#5B8A72}.tick-large{background:var(--burnt)}
-.tick-apk{background:#8A9A5B}.tick-dl{background:var(--turmeric)}
-.tick-free{background:#6B5B45}
 /* theme tabs as index rows, thread tick instead of gradient swatch */
 .theme-list{gap:0}
 .ttab{border:0;border-block-start:1px solid var(--line-light);border-radius:0;
@@ -502,6 +458,49 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
 .scr[data-theme="material"] .floatbar{border-radius:0}
 .scr[data-theme="glass"] .srow::before{background:#6FE3CF}
 
+
+/* v0.80 design unify: one pill, one border weight */
+:root{--r-pill:99px;--bw:1px}
+.rows .tag,.live-tag,.badge,.chip-btn,.road-item .state,.road-tags li{border-radius:var(--r-pill);border-width:var(--bw)}
+.dup-demo figure,.mon-panel{border-radius:var(--r-card);border-width:var(--bw)}
+
+/* theme preview rebuild: fixed phone, instant clean switch, no mixed colours */
+.theme-phone .phone{width:min(320px,86vw);padding:10px;border-radius:2.6rem}
+.scr,.scr *,.scr *::before,.scr *::after{transition:none!important;animation:none!important}
+.scr{height:600px;min-height:0;border-radius:calc(2.6rem - 10px)}
+@media(max-width:560px){.scr{height:560px}}
+.scr-bg{opacity:0}
+.scr[data-theme="sadu"] .scr-bg{opacity:1}
+.scr[data-theme="glass"] .scr-bg{opacity:1}
+.statusbar{flex:none;padding:.75rem 1.3rem .1rem}
+.scr-body{flex:1;min-height:0;gap:.7rem;padding:.7rem 1rem .8rem}
+.scr-body .hi{font-size:.8rem}
+.scr-body .ttl{font-size:1.05rem}
+.scard{padding:.95rem 1rem;border-radius:1.15rem}
+.scr[data-theme="sadu"] .scard{background:var(--s-card);border:1px solid var(--s-line)}
+.scr[data-theme="material"] .scard{background:var(--s-card);border:1px solid var(--s-line);border-radius:1.5rem 1.5rem 1.5rem .6rem}
+.scr[data-theme="glass"] .scard{background:rgba(255,255,255,.12);border:1px solid rgba(255,255,255,.3);border-radius:1.3rem;backdrop-filter:blur(14px) saturate(1.5);-webkit-backdrop-filter:blur(14px) saturate(1.5);box-shadow:inset 0 1px 0 rgba(255,255,255,.45)}
+.band-free{font-size:1.6rem;white-space:nowrap}
+.band-of{white-space:nowrap;font-size:.8rem}
+.seg{height:14px;gap:0;border-radius:99px;overflow:hidden;background:var(--seg-free)}
+.seg i{border-radius:0}
+.seg::after{display:none}
+.srow{padding-block:.6rem;gap:.7rem;flex-wrap:nowrap}
+.srow b{flex:1;min-width:0;white-space:nowrap;overflow:hidden;text-overflow:ellipsis;font-size:.92rem}
+.srow span{white-space:nowrap;font-size:.85rem}
+.clean-line{gap:.2rem}
+.clean-line b{font-size:1rem;white-space:nowrap}
+.clean-line span{font-size:.82rem}
+.scan-btn{flex:none;margin-block-start:auto;min-height:50px}
+.scr[data-theme="sadu"] .scan-btn{clip-path:polygon(0 0,calc(100% - 14px) 0,100% 14px,100% 100%,14px 100%,0 calc(100% - 14px));border-radius:0}
+.scr[data-theme="material"] .scan-btn,.scr[data-theme="glass"] .scan-btn{clip-path:none;border-radius:99px}
+.floatbar{flex:none;margin:0;padding:.5rem .35rem 1.15rem;border-radius:0}
+.scr[data-theme="sadu"] .floatbar{background:#110E0D}
+.scr[data-theme="material"] .floatbar{background:var(--s-bar-bg);border-radius:0}
+.scr[data-theme="glass"] .floatbar{margin:.3rem .75rem .85rem;padding:.4rem;border-radius:99px}
+.fb-item{font-size:.66rem;padding:.4rem .05rem .15rem;white-space:nowrap}
+.fb-item svg{width:18px;height:18px}
+
 @media(prefers-reduced-motion:reduce){
   html{scroll-behavior:auto}
   *,*::before,*::after{transition:none!important;animation:none!important}
@@ -517,7 +516,6 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       <a href="#features">المزايا</a>
       <a href="#monitor">مراقبة الخلفية</a>
       <a href="#themes">الثيمات</a>
-      <a href="#privacy">الخصوصية</a>
       <a href="#pro">برو</a>
       <a href="#faq">أسئلة</a>
       <a class="cta" href="#download">قريبًا</a>
@@ -698,9 +696,9 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
                 <div class="seg" aria-hidden="true"><i class="seg-clean" style="width:6.2%"></i><i class="seg-used" style="width:32%"></i><i class="seg-free" style="width:61.7%"></i></div>
               </div>
               <div class="scard">
-                <div class="srow"><b>مراقبة التطبيقات بالخلفية</b><span>مباشرة</span></div>
+                <div class="srow"><b>مراقبة الخلفية</b><span>مباشرة</span></div>
                 <div class="srow"><b>أكبر الملفات</b><span class="num">3.3 جيجابايت</span></div>
-                <div class="srow"><b>وسائط واتساب</b><span class="num">10.6 جيجابايت</span></div>
+                <div class="srow"><b>واتساب</b><span class="num">10.6 جيجابايت</span></div>
                 <div class="srow"><b>سلة المهملات</b><span>فارغة</span></div>
               </div>
               <div class="scard clean-line"><b class="num">قابلة للتنظيف: 13.9 جيجابايت</b><span>حددنا لك الآمن بس، والباقي تراجعه بنفسك</span></div>
@@ -735,32 +733,6 @@ footer{background:var(--charcoal);color:var(--on-dark-soft);padding-block:2.4rem
       <li><p class="n num">3</p><h3>نظّف</h3>
         <p>المحدد يروح للمهملات، وتقدر تسترجع أي ملف. وبعدها تشوف المساحة قبل وبعد.</p></li>
     </ol>
-  </div>
-</section>
-
-<!-- privacy -->
-<section class="sec dark privacy" id="privacy">
-  <div class="wrap">
-    <p class="big">ملفاتك ما تطلع من جوالك. <em>الفحص والتنظيف يصيرون داخله.</em></p>
-    <ul class="facts">
-      <li><b>الإنترنت لأشياء محددة</b><span>الشراء والتفعيل والدعم وفحص التحديثات إذا فعّلته، وبس. التنظيف وبياناتك ما تطلع من جهازك، ما فيه رفع ولا مشاركة.</span></li>
-      <li><b>بدون إعلانات وتتبع</b><span>ما فيه إعلانات ولا تتبع ولا حسابات.</span></li>
-      <li><b>صلاحيات واضحة</b><span>كل صلاحية مشروحة قبل ما تفعّلها، وتقدر تغيرها من الإعدادات.</span></li>
-    </ul>
-    <div class="perm">
-      <h3>يعرف وش عندك، ويتصرف على أساسه</h3>
-      <p>ما يحتاج تدوّر بالإعدادات. نظّف يكتشف الروت ونوعه، وإذا Shizuku شغال يكتشفه بعد.</p>
-      <table>
-        <tbody>
-          <tr><th scope="row"><bdi>Magisk</bdi></th>
-            <td><b>يُكتشف تلقائيًا.</b> إذا جوالك مروّت بـMagisk، يطلب نظّف صلاحية الجذر ويطلع لك طلب التأكيد المعتاد. توافق مرة، ويشتغل التنظيف العميق وإيقاف الخلفية كامل.</td></tr>
-          <tr><th scope="row"><bdi>KernelSU</bdi></th>
-            <td><b>يُكتشف تلقائيًا.</b> إذا الروت KernelSU، يكتشفه نظّف ويوجّهك تفعّله يدويًا من المانجر، لأن التفعيل عنده ما يصير من داخل التطبيقات.</td></tr>
-          <tr><th scope="row"><bdi>Shizuku</bdi></th>
-            <td><b>يُكتشف ويُعرض حالته.</b> إذا Shizuku مثبّت عندك وشغال، نظّف يكتشفه ويعرض حالته. ربطه الكامل للتنظيف العميق والإيقاف ما اكتمل بعد، والتنظيف العادي يشتغل بدونه كامل.</td></tr>
-        </tbody>
-      </table>
-    </div>
   </div>
 </section>
 
